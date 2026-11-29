@@ -1,6 +1,6 @@
 # Strategie-Labor
 
-Letzter Lauf: 22.11.2026 11:30 UTC · Daten: BTC/USD, 1h-Kerzen, 22.11.2024 bis 22.11.2026
+Letzter Lauf: 29.11.2026 12:00 UTC · Daten: BTC/USD, 1h-Kerzen, 29.11.2024 bis 29.11.2026
 
 Die KI erfindet aus den vorhandenen Bausteinen (Indikatoren, Kerzenmuster, Marktstruktur) neue Strategien. Standard: Suche auf den älteren 50 %; danach zwei getrennte Validierungsfenster und ein späterer Holdout. Prüfung mit Trader/PaperBroker, Gebühren, Slippage, Stops und Risikolimits. Erforderlich: mindestens 30 abgeschlossene Trades insgesamt, positive Rendite und Profit Factor >=1,2 in jedem Fenster, höchstens 15 % Drawdown und insgesamt besser als kostenbereinigtes Halten. Ein Bestehen startet nur die Paper-Probe: mindestens 14 Tage nach Fund und 20 regulär geschlossene Trades. Erst Status active darf im KI-Bot mitstimmen.
 
@@ -8,11 +8,11 @@ Die KI erfindet aus den vorhandenen Bausteinen (Indikatoren, Kerzenmuster, Markt
 
 | Regel | Training | Prüfung | Trades (Prüfung) | Bitcoin halten (Prüfung) | Ergebnis |
 |---|---|---|---|---|---|
-| Kaufen, wenn Trendwechsel nach unten (CHoCH) UND neues 20-Kerzen-Tief. Verkaufen, wenn Rücksetzer in die Fibonacci-Zone 38,2-61,8 % nach einem Aufwärtsimpuls UND neues 20-Kerzen-Tief. | +20.3 % | +0.0 % | 0 | -31.1 % | durchgefallen |
-| Kaufen, wenn neues 20-Kerzen-Tief UND Trendwechsel nach unten (CHoCH). Verkaufen, wenn Rücksetzer in die Fibonacci-Zone 38,2-61,8 % nach einem Aufwärtsimpuls UND Kurs über der Bollinger-Mitte. | +6.6 % | +0.0 % | 0 | -31.1 % | durchgefallen |
-| Kaufen, wenn Trendwechsel nach unten (CHoCH) UND neues 20-Kerzen-Tief. Verkaufen, wenn Rücksetzer in die Fibonacci-Zone 38,2-61,8 % nach einem Aufwärtsimpuls UND Momentum (10 Kerzen) positiv. | +1.6 % | +0.0 % | 0 | -31.1 % | durchgefallen |
-| Kaufen, wenn neues 20-Kerzen-Tief UND Trendwechsel nach unten (CHoCH). Verkaufen, wenn Rücksetzer in die Fibonacci-Zone 38,2-61,8 % nach einem Aufwärtsimpuls UND bearishes Kerzenmuster. | -9.6 % | +0.0 % | 0 | -31.1 % | durchgefallen |
-| Kaufen, wenn neues 20-Kerzen-Tief UND Trendwechsel nach unten (CHoCH). Verkaufen, wenn Rücksetzer in die Fibonacci-Zone 38,2-61,8 % nach einem Aufwärtsimpuls. | -9.6 % | +0.0 % | 0 | -31.1 % | durchgefallen |
+| Kaufen, wenn Marktstruktur aufwärts (höhere Hochs/Tiefs) UND bullishe RSI-Divergenz. Verkaufen, wenn Rücksetzer in die Fibonacci-Zone 38,2-61,8 % nach einem Aufwärtsimpuls. | -4.1 % | +0.0 % | 0 | -38.2 % | durchgefallen |
+| Kaufen, wenn bullishe RSI-Divergenz UND Marktstruktur aufwärts (höhere Hochs/Tiefs). Verkaufen, wenn Trendwechsel nach unten (CHoCH). | -16.1 % | +0.0 % | 0 | -38.2 % | durchgefallen |
+| Kaufen, wenn Marktstruktur aufwärts (höhere Hochs/Tiefs) UND bullishe RSI-Divergenz. Verkaufen, wenn RSI über 70 (überkauft). | -16.8 % | +0.0 % | 0 | -38.2 % | durchgefallen |
+| Kaufen, wenn Marktstruktur aufwärts (höhere Hochs/Tiefs) UND bullishe RSI-Divergenz. Verkaufen, wenn Kurs über der 200er-Linie. | -23.6 % | +0.0 % | 0 | -38.2 % | durchgefallen |
+| Kaufen, wenn Marktstruktur aufwärts (höhere Hochs/Tiefs) UND bullishe RSI-Divergenz. Verkaufen, wenn Kurs über dem oberen Bollinger-Band. | -28.6 % | +0.0 % | 0 | -38.2 % | durchgefallen |
 
 ## Strategie-Bibliothek und Freigabestatus
 
