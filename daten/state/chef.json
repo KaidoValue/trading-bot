@@ -1,11 +1,11 @@
 {
  "start": 100.0,
- "equity": 94.06186744031731,
+ "equity": 94.01400876216368,
  "peak": 100.37046292995028,
  "weights": {
-  "config_langfrist": 0.2549,
+  "config_langfrist": 0.2684,
   "config_daytrading": 0.3,
-  "config_risiko": 0.133
+  "config_risiko": 0.1831
  },
  "last": {
   "config_langfrist": 94.9973176819776,
@@ -11424,8 +11424,17 @@
     "config_risiko": 0.0
    },
    "equity": 94.06186744031731
+  },
+  {
+   "t": "2026-11-29T14:05:51.929876+00:00",
+   "r": {
+    "config_langfrist": 0.0,
+    "config_daytrading": 0.0,
+    "config_risiko": 0.0
+   },
+   "equity": 94.06186744031731
   }
  ],
- "fees": 2.081265687100673,
- "reason": "Marktphase \u00abAbw\u00e4rtstrend, wild\u00bb, Einsch\u00e4tzung: Langfrist -1.5 %, KI +0.0 %, Risiko -5.6 %"
+ "fees": 2.1291243652543064,
+ "reason": "Marktphase \u00abAbw\u00e4rtstrend, wild\u00bb, Einsch\u00e4tzung: Langfrist -1.1 %, KI +0.0 %, Risiko -3.9 %"
 }
