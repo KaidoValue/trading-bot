@@ -3,28 +3,28 @@
   "closed": [],
   "last_bar": {
     "kurz:BTC/CHF": {
-      "__dt__": "2026-11-30T04:00:00+00:00"
+      "__dt__": "2026-11-30T05:00:00+00:00"
     },
     "kurz:ETH/CHF": {
-      "__dt__": "2026-11-30T04:00:00+00:00"
+      "__dt__": "2026-11-30T05:00:00+00:00"
     },
     "kurz:BNB/CHF": {
-      "__dt__": "2026-11-30T04:00:00+00:00"
+      "__dt__": "2026-11-30T05:00:00+00:00"
     },
     "kurz:XRP/CHF": {
-      "__dt__": "2026-11-30T04:00:00+00:00"
+      "__dt__": "2026-11-30T05:00:00+00:00"
     },
     "kurz:SOL/CHF": {
-      "__dt__": "2026-11-30T04:00:00+00:00"
+      "__dt__": "2026-11-30T05:00:00+00:00"
     },
     "kurz:TRX/CHF": {
-      "__dt__": "2026-11-30T04:00:00+00:00"
+      "__dt__": "2026-11-30T05:00:00+00:00"
     },
     "kurz:ZEC/CHF": {
-      "__dt__": "2026-11-30T04:00:00+00:00"
+      "__dt__": "2026-11-30T05:00:00+00:00"
     },
     "kurz:HYPE/CHF": {
-      "__dt__": "2026-11-30T04:00:00+00:00"
+      "__dt__": "2026-11-30T05:00:00+00:00"
     },
     "mittel:BTC/CHF": {
       "__dt__": "2026-11-30T00:00:00+00:00"
@@ -82,10 +82,10 @@
       "horizon": "kurz",
       "timeframe": "1h",
       "checked": {
-        "__dt__": "2026-11-30T05:02:57.344282+00:00"
+        "__dt__": "2026-11-30T06:02:56.592476+00:00"
       },
       "bar": {
-        "__dt__": "2026-11-30T04:00:00+00:00"
+        "__dt__": "2026-11-30T05:00:00+00:00"
       },
       "signal": -1,
       "reason": "BTC/CHF: Signal 'raus', bleibe in Cash",
@@ -98,7 +98,7 @@
         "research": {
           "status": "Sammelt Lernf\u00e4lle",
           "completed": 770,
-          "pending": 5,
+          "pending": 8,
           "invalid": 0,
           "journal": "daten/research/config_daytrading_kurz_35786b62a2d8dfda.json",
           "candidate": null,
@@ -114,10 +114,10 @@
       "horizon": "kurz",
       "timeframe": "1h",
       "checked": {
-        "__dt__": "2026-11-30T05:02:57.344282+00:00"
+        "__dt__": "2026-11-30T06:02:56.592476+00:00"
       },
       "bar": {
-        "__dt__": "2026-11-30T04:00:00+00:00"
+        "__dt__": "2026-11-30T05:00:00+00:00"
       },
       "signal": -1,
       "reason": "ETH/CHF: Signal 'raus', bleibe in Cash",
@@ -130,7 +130,7 @@
         "research": {
           "status": "Sammelt Lernf\u00e4lle",
           "completed": 770,
-          "pending": 6,
+          "pending": 8,
           "invalid": 0,
           "journal": "daten/research/config_daytrading_kurz_35786b62a2d8dfda.json",
           "candidate": null,
@@ -146,10 +146,10 @@
       "horizon": "kurz",
       "timeframe": "1h",
       "checked": {
-        "__dt__": "2026-11-30T05:02:57.344282+00:00"
+        "__dt__": "2026-11-30T06:02:56.592476+00:00"
       },
       "bar": {
-        "__dt__": "2026-11-30T04:00:00+00:00"
+        "__dt__": "2026-11-30T05:00:00+00:00"
       },
       "signal": -1,
       "reason": "BNB/CHF: Signal 'raus', bleibe in Cash",
@@ -162,7 +162,7 @@
         "research": {
           "status": "Sammelt Lernf\u00e4lle",
           "completed": 770,
-          "pending": 6,
+          "pending": 8,
           "invalid": 0,
           "journal": "daten/research/config_daytrading_kurz_35786b62a2d8dfda.json",
           "candidate": null,
@@ -178,10 +178,10 @@
       "horizon": "kurz",
       "timeframe": "1h",
       "checked": {
-        "__dt__": "2026-11-30T05:02:57.344282+00:00"
+        "__dt__": "2026-11-30T06:02:56.592476+00:00"
       },
       "bar": {
-        "__dt__": "2026-11-30T04:00:00+00:00"
+        "__dt__": "2026-11-30T05:00:00+00:00"
       },
       "signal": -1,
       "reason": "XRP/CHF: Signal 'raus', bleibe in Cash",
@@ -194,7 +194,7 @@
         "research": {
           "status": "Sammelt Lernf\u00e4lle",
           "completed": 770,
-          "pending": 6,
+          "pending": 8,
           "invalid": 0,
           "journal": "daten/research/config_daytrading_kurz_35786b62a2d8dfda.json",
           "candidate": null,
@@ -210,10 +210,10 @@
       "horizon": "kurz",
       "timeframe": "1h",
       "checked": {
-        "__dt__": "2026-11-30T05:02:57.344282+00:00"
+        "__dt__": "2026-11-30T06:02:56.592476+00:00"
       },
       "bar": {
-        "__dt__": "2026-11-30T04:00:00+00:00"
+        "__dt__": "2026-11-30T05:00:00+00:00"
       },
       "signal": -1,
       "reason": "SOL/CHF: Signal 'raus', bleibe in Cash",
@@ -226,7 +226,7 @@
         "research": {
           "status": "Sammelt Lernf\u00e4lle",
           "completed": 770,
-          "pending": 6,
+          "pending": 8,
           "invalid": 0,
           "journal": "daten/research/config_daytrading_kurz_35786b62a2d8dfda.json",
           "candidate": null,
@@ -242,10 +242,10 @@
       "horizon": "kurz",
       "timeframe": "1h",
       "checked": {
-        "__dt__": "2026-11-30T05:02:57.344282+00:00"
+        "__dt__": "2026-11-30T06:02:56.592476+00:00"
       },
       "bar": {
-        "__dt__": "2026-11-30T04:00:00+00:00"
+        "__dt__": "2026-11-30T05:00:00+00:00"
       },
       "signal": -1,
       "reason": "TRX/CHF: Signal 'raus', bleibe in Cash",
@@ -258,7 +258,7 @@
         "research": {
           "status": "Sammelt Lernf\u00e4lle",
           "completed": 770,
-          "pending": 7,
+          "pending": 8,
           "invalid": 0,
           "journal": "daten/research/config_daytrading_kurz_35786b62a2d8dfda.json",
           "candidate": null,
@@ -274,10 +274,10 @@
       "horizon": "kurz",
       "timeframe": "1h",
       "checked": {
-        "__dt__": "2026-11-30T05:02:57.344282+00:00"
+        "__dt__": "2026-11-30T06:02:56.592476+00:00"
       },
       "bar": {
-        "__dt__": "2026-11-30T04:00:00+00:00"
+        "__dt__": "2026-11-30T05:00:00+00:00"
       },
       "signal": -1,
       "reason": "ZEC/CHF: Signal 'raus', bleibe in Cash",
@@ -290,7 +290,7 @@
         "research": {
           "status": "Sammelt Lernf\u00e4lle",
           "completed": 770,
-          "pending": 7,
+          "pending": 8,
           "invalid": 0,
           "journal": "daten/research/config_daytrading_kurz_35786b62a2d8dfda.json",
           "candidate": null,
@@ -306,10 +306,10 @@
       "horizon": "kurz",
       "timeframe": "1h",
       "checked": {
-        "__dt__": "2026-11-30T05:02:57.344282+00:00"
+        "__dt__": "2026-11-30T06:02:56.592476+00:00"
       },
       "bar": {
-        "__dt__": "2026-11-30T04:00:00+00:00"
+        "__dt__": "2026-11-30T05:00:00+00:00"
       },
       "signal": -1,
       "reason": "HYPE/CHF: Signal 'raus', bleibe in Cash",
@@ -891,7 +891,7 @@
     "alerts": []
   },
   "updated": {
-    "__dt__": "2026-11-30T05:33:28.571522+00:00"
+    "__dt__": "2026-11-30T06:03:59.511589+00:00"
   },
   "risk": {
     "peak_equity": 100.0,
@@ -908,36 +908,36 @@
   },
   "prices": {
     "BTC/CHF": [
-      50320.8,
-      "2026-11-30T05:32:56+00:00"
+      50313.1,
+      "2026-11-30T06:02:56+00:00"
     ],
     "ETH/CHF": [
-      1401.06,
-      "2026-11-30T05:32:56+00:00"
+      1401.08,
+      "2026-11-30T06:02:56+00:00"
     ],
     "BNB/CHF": [
-      464.752794,
-      "2026-11-30T05:32:56+00:00"
+      464.65115009999994,
+      "2026-11-30T06:02:56+00:00"
     ],
     "XRP/CHF": [
-      0.7882441299999999,
-      "2026-11-30T05:32:56+00:00"
+      0.7892691839,
+      "2026-11-30T06:02:56+00:00"
     ],
     "SOL/CHF": [
-      60.120528,
-      "2026-11-30T05:32:56+00:00"
+      60.0644769,
+      "2026-11-30T06:02:56+00:00"
     ],
     "TRX/CHF": [
-      0.24967026460000002,
-      "2026-11-30T05:32:56+00:00"
+      0.24992504505,
+      "2026-11-30T06:02:56+00:00"
     ],
     "ZEC/CHF": [
-      636.68611,
-      "2026-11-30T05:32:56+00:00"
+      635.4330547000001,
+      "2026-11-30T06:02:56+00:00"
     ],
     "HYPE/CHF": [
-      55.91477199999999,
-      "2026-11-30T05:32:56+00:00"
+      55.9327918,
+      "2026-11-30T06:02:56+00:00"
     ]
   },
   "abgleich": {
@@ -950,9 +950,9 @@
     "positions": {},
     "interest_paid": 0.0,
     "interest_at": {
-      "__dt__": "2026-11-30T05:32:56.782636+00:00"
+      "__dt__": "2026-11-30T06:02:56.592476+00:00"
     },
-    "quote_usd": 1.1936022917164002,
+    "quote_usd": 1.1932177503072536,
     "volume": []
   }
 }
