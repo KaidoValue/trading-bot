@@ -3,28 +3,28 @@
   "closed": [],
   "last_bar": {
     "kurz:BTC/CHF": {
-      "__dt__": "2026-12-02T20:00:00+00:00"
+      "__dt__": "2026-12-02T21:00:00+00:00"
     },
     "kurz:ETH/CHF": {
-      "__dt__": "2026-12-02T20:00:00+00:00"
+      "__dt__": "2026-12-02T21:00:00+00:00"
     },
     "kurz:BNB/CHF": {
-      "__dt__": "2026-12-02T20:00:00+00:00"
+      "__dt__": "2026-12-02T21:00:00+00:00"
     },
     "kurz:XRP/CHF": {
-      "__dt__": "2026-12-02T20:00:00+00:00"
+      "__dt__": "2026-12-02T21:00:00+00:00"
     },
     "kurz:SOL/CHF": {
-      "__dt__": "2026-12-02T20:00:00+00:00"
+      "__dt__": "2026-12-02T21:00:00+00:00"
     },
     "kurz:TRX/CHF": {
-      "__dt__": "2026-12-02T20:00:00+00:00"
+      "__dt__": "2026-12-02T21:00:00+00:00"
     },
     "kurz:ZEC/CHF": {
-      "__dt__": "2026-12-02T20:00:00+00:00"
+      "__dt__": "2026-12-02T21:00:00+00:00"
     },
     "kurz:HYPE/CHF": {
-      "__dt__": "2026-12-02T20:00:00+00:00"
+      "__dt__": "2026-12-02T21:00:00+00:00"
     },
     "mittel:BTC/CHF": {
       "__dt__": "2026-12-02T16:00:00+00:00"
@@ -82,10 +82,10 @@
       "horizon": "kurz",
       "timeframe": "1h",
       "checked": {
-        "__dt__": "2026-12-02T21:02:57.557318+00:00"
+        "__dt__": "2026-12-02T22:02:57.146171+00:00"
       },
       "bar": {
-        "__dt__": "2026-12-02T20:00:00+00:00"
+        "__dt__": "2026-12-02T21:00:00+00:00"
       },
       "signal": -1,
       "reason": "BTC/CHF: Signal 'raus', bleibe in Cash",
@@ -97,7 +97,7 @@
         "simulated_closed": 0,
         "research": {
           "status": "Sammelt Lernf\u00e4lle",
-          "completed": 845,
+          "completed": 848,
           "pending": 6,
           "invalid": 0,
           "journal": "daten/research/config_daytrading_kurz_35786b62a2d8dfda.json",
@@ -114,10 +114,10 @@
       "horizon": "kurz",
       "timeframe": "1h",
       "checked": {
-        "__dt__": "2026-12-02T21:02:57.557318+00:00"
+        "__dt__": "2026-12-02T22:02:57.146171+00:00"
       },
       "bar": {
-        "__dt__": "2026-12-02T20:00:00+00:00"
+        "__dt__": "2026-12-02T21:00:00+00:00"
       },
       "signal": -1,
       "reason": "ETH/CHF: Signal 'raus', bleibe in Cash",
@@ -129,7 +129,7 @@
         "simulated_closed": 0,
         "research": {
           "status": "Sammelt Lernf\u00e4lle",
-          "completed": 845,
+          "completed": 848,
           "pending": 6,
           "invalid": 0,
           "journal": "daten/research/config_daytrading_kurz_35786b62a2d8dfda.json",
@@ -146,10 +146,10 @@
       "horizon": "kurz",
       "timeframe": "1h",
       "checked": {
-        "__dt__": "2026-12-02T21:02:57.557318+00:00"
+        "__dt__": "2026-12-02T22:02:57.146171+00:00"
       },
       "bar": {
-        "__dt__": "2026-12-02T20:00:00+00:00"
+        "__dt__": "2026-12-02T21:00:00+00:00"
       },
       "signal": -1,
       "reason": "BNB/CHF: Signal 'raus', bleibe in Cash",
@@ -161,8 +161,8 @@
         "simulated_closed": 0,
         "research": {
           "status": "Sammelt Lernf\u00e4lle",
-          "completed": 845,
-          "pending": 7,
+          "completed": 848,
+          "pending": 6,
           "invalid": 0,
           "journal": "daten/research/config_daytrading_kurz_35786b62a2d8dfda.json",
           "candidate": null,
@@ -178,10 +178,10 @@
       "horizon": "kurz",
       "timeframe": "1h",
       "checked": {
-        "__dt__": "2026-12-02T21:02:57.557318+00:00"
+        "__dt__": "2026-12-02T22:02:57.146171+00:00"
       },
       "bar": {
-        "__dt__": "2026-12-02T20:00:00+00:00"
+        "__dt__": "2026-12-02T21:00:00+00:00"
       },
       "signal": -1,
       "reason": "XRP/CHF: Signal 'raus', bleibe in Cash",
@@ -193,8 +193,8 @@
         "simulated_closed": 0,
         "research": {
           "status": "Sammelt Lernf\u00e4lle",
-          "completed": 845,
-          "pending": 7,
+          "completed": 848,
+          "pending": 6,
           "invalid": 0,
           "journal": "daten/research/config_daytrading_kurz_35786b62a2d8dfda.json",
           "candidate": null,
@@ -210,10 +210,10 @@
       "horizon": "kurz",
       "timeframe": "1h",
       "checked": {
-        "__dt__": "2026-12-02T21:02:57.557318+00:00"
+        "__dt__": "2026-12-02T22:02:57.146171+00:00"
       },
       "bar": {
-        "__dt__": "2026-12-02T20:00:00+00:00"
+        "__dt__": "2026-12-02T21:00:00+00:00"
       },
       "signal": -1,
       "reason": "SOL/CHF: Signal 'raus', bleibe in Cash",
@@ -225,8 +225,8 @@
         "simulated_closed": 0,
         "research": {
           "status": "Sammelt Lernf\u00e4lle",
-          "completed": 845,
-          "pending": 8,
+          "completed": 848,
+          "pending": 6,
           "invalid": 0,
           "journal": "daten/research/config_daytrading_kurz_35786b62a2d8dfda.json",
           "candidate": null,
@@ -242,10 +242,10 @@
       "horizon": "kurz",
       "timeframe": "1h",
       "checked": {
-        "__dt__": "2026-12-02T21:02:57.557318+00:00"
+        "__dt__": "2026-12-02T22:02:57.146171+00:00"
       },
       "bar": {
-        "__dt__": "2026-12-02T20:00:00+00:00"
+        "__dt__": "2026-12-02T21:00:00+00:00"
       },
       "signal": -1,
       "reason": "TRX/CHF: Signal 'raus', bleibe in Cash",
@@ -257,8 +257,8 @@
         "simulated_closed": 0,
         "research": {
           "status": "Sammelt Lernf\u00e4lle",
-          "completed": 845,
-          "pending": 8,
+          "completed": 848,
+          "pending": 6,
           "invalid": 0,
           "journal": "daten/research/config_daytrading_kurz_35786b62a2d8dfda.json",
           "candidate": null,
@@ -274,10 +274,10 @@
       "horizon": "kurz",
       "timeframe": "1h",
       "checked": {
-        "__dt__": "2026-12-02T21:02:57.557318+00:00"
+        "__dt__": "2026-12-02T22:02:57.146171+00:00"
       },
       "bar": {
-        "__dt__": "2026-12-02T20:00:00+00:00"
+        "__dt__": "2026-12-02T21:00:00+00:00"
       },
       "signal": -1,
       "reason": "ZEC/CHF: Signal 'raus', bleibe in Cash",
@@ -289,8 +289,8 @@
         "simulated_closed": 0,
         "research": {
           "status": "Sammelt Lernf\u00e4lle",
-          "completed": 845,
-          "pending": 8,
+          "completed": 848,
+          "pending": 7,
           "invalid": 0,
           "journal": "daten/research/config_daytrading_kurz_35786b62a2d8dfda.json",
           "candidate": null,
@@ -306,10 +306,10 @@
       "horizon": "kurz",
       "timeframe": "1h",
       "checked": {
-        "__dt__": "2026-12-02T21:02:57.557318+00:00"
+        "__dt__": "2026-12-02T22:02:57.146171+00:00"
       },
       "bar": {
-        "__dt__": "2026-12-02T20:00:00+00:00"
+        "__dt__": "2026-12-02T21:00:00+00:00"
       },
       "signal": -1,
       "reason": "HYPE/CHF: Signal 'raus', bleibe in Cash",
@@ -321,7 +321,7 @@
         "simulated_closed": 0,
         "research": {
           "status": "Sammelt Lernf\u00e4lle",
-          "completed": 845,
+          "completed": 848,
           "pending": 8,
           "invalid": 0,
           "journal": "daten/research/config_daytrading_kurz_35786b62a2d8dfda.json",
@@ -849,7 +849,7 @@
   "research": {
     "kurz": {
       "status": "Sammelt Lernf\u00e4lle",
-      "completed": 845,
+      "completed": 848,
       "pending": 8,
       "invalid": 0,
       "journal": "daten/research/config_daytrading_kurz_35786b62a2d8dfda.json",
@@ -880,38 +880,18 @@
   },
   "news": {
     "fear_greed": 12,
-    "news_score": -1.0,
-    "themes": {
-      "hack": [
-        "bitcoinmagazine",
-        "coindesk"
-      ]
-    },
+    "news_score": 0.0,
+    "themes": {},
     "analysis": {
       "status": "Sprachanalyse ausgeschaltet",
       "items": []
     },
     "blackout": null,
-    "evidence": [
-      {
-        "theme": "hack",
-        "source": "bitcoinmagazine",
-        "title": "Binance Serves Court Order to Bitcoin Hackers Through 23,444 Tiny Payments",
-        "link": "https://bitcoinmagazine.com/news/binance-court-order-bitcoin-hackers",
-        "published": "2026-12-02T13:30:00+00:00"
-      },
-      {
-        "theme": "hack",
-        "source": "coindesk",
-        "title": "Binance serves North Korean hackers a court order via 23,444 tiny bitcoin payments",
-        "link": "https://www.coindesk.com/markets/2026/12/02/binance-serves-north-korean-hackers-a-court-order-via-23-444-tiny-bitcoin-payments",
-        "published": "2026-12-02T07:03:17+00:00"
-      }
-    ],
+    "evidence": [],
     "alerts": []
   },
   "updated": {
-    "__dt__": "2026-12-02T21:33:29.388133+00:00"
+    "__dt__": "2026-12-02T22:03:59.689362+00:00"
   },
   "risk": {
     "peak_equity": 100.0,
@@ -928,36 +908,36 @@
   },
   "prices": {
     "BTC/CHF": [
-      50452.1,
-      "2026-12-02T21:32:58+00:00"
+      50242.8,
+      "2026-12-02T22:02:57+00:00"
     ],
     "ETH/CHF": [
-      1411.28,
-      "2026-12-02T21:32:58+00:00"
+      1410.8,
+      "2026-12-02T22:02:57+00:00"
     ],
     "BNB/CHF": [
-      477.98484540000004,
-      "2026-12-02T21:32:58+00:00"
+      477.4612156,
+      "2026-12-02T22:02:57+00:00"
     ],
     "XRP/CHF": [
-      0.7938687831,
-      "2026-12-02T21:32:58+00:00"
+      0.7941347056,
+      "2026-12-02T22:02:57+00:00"
     ],
     "SOL/CHF": [
-      61.11388590000001,
-      "2026-12-02T21:32:58+00:00"
+      60.89646080000001,
+      "2026-12-02T22:02:57+00:00"
     ],
     "TRX/CHF": [
-      0.24730775150999998,
-      "2026-12-02T21:32:58+00:00"
+      0.24721856175999998,
+      "2026-12-02T22:02:57+00:00"
     ],
     "ZEC/CHF": [
-      663.9433635,
-      "2026-12-02T21:32:58+00:00"
+      662.8861812,
+      "2026-12-02T22:02:57+00:00"
     ],
     "HYPE/CHF": [
-      55.9566318,
-      "2026-12-02T21:32:58+00:00"
+      55.986004,
+      "2026-12-02T22:02:57+00:00"
     ]
   },
   "abgleich": {
@@ -970,9 +950,9 @@
     "positions": {},
     "interest_paid": 0.0,
     "interest_at": {
-      "__dt__": "2026-12-02T21:32:58.031460+00:00"
+      "__dt__": "2026-12-02T22:02:57.146171+00:00"
     },
-    "quote_usd": 1.176982921977802,
+    "quote_usd": 1.1770799001836245,
     "volume": []
   }
 }
