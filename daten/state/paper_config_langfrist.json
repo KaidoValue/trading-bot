@@ -134,14 +134,14 @@
       "__dt__": "2026-11-15T00:01:00+00:00"
     }
   },
-  "note": "[lang] BTC/CHF: Signal 'raus', bleibe in Cash | [lang] ETH/CHF: Signal 'raus', bleibe in Cash | [lang] BNB/CHF: Signal 'raus', bleibe in Cash | [lang] XRP/CHF: Signal 'raus', bleibe in Cash | [lang] SOL/CHF: Signal 'raus', bleibe in Cash | [lang] TRX/CHF: Signal 'raus', bleibe in Cash | [lang] ZEC/CHF: kein Einstieg (Order kleiner als Mindestgr\u00f6sse) | [lang] HYPE/CHF: kein Signal | [mittel] BTC/CHF: Signal 'raus', bleibe in Cash | [mittel] ETH/CHF: kein Signal | [mittel] BNB/CHF: kein Signal | [mittel] XRP/CHF: kein Einstieg gegen den langfristigen Trend (200-Tage-Linie) | [mittel] SOL/CHF: kein Signal | [mittel] TRX/CHF: Signal 'raus', bleibe in Cash | [mittel] ZEC/CHF: kein Einstieg (Kursziel 3.09%, erforderlich 8.50% inkl. Geb\u00fchrenpuffer) | [mittel] HYPE/CHF: kein Signal | [kurz] BTC/CHF: Signal 'raus', bleibe in Cash | [kurz] ETH/CHF: Signal 'raus', bleibe in Cash | [kurz] BNB/CHF: Signal 'raus', bleibe in Cash | [kurz] XRP/CHF: Signal 'raus', bleibe in Cash | [kurz] SOL/CHF: Signal 'raus', bleibe in Cash | [kurz] TRX/CHF: Signal 'raus', bleibe in Cash | [kurz] ZEC/CHF: Signal 'raus', bleibe in Cash | [kurz] HYPE/CHF: Signal 'raus', bleibe in Cash",
+  "note": "[lang] BTC/CHF: Signal 'raus', bleibe in Cash | [lang] ETH/CHF: Signal 'raus', bleibe in Cash | [lang] BNB/CHF: Signal 'raus', bleibe in Cash | [lang] XRP/CHF: Signal 'raus', bleibe in Cash | [lang] SOL/CHF: Signal 'raus', bleibe in Cash | [lang] TRX/CHF: Signal 'raus', bleibe in Cash | [lang] ZEC/CHF: kein Einstieg (Order kleiner als Mindestgr\u00f6sse) | [lang] HYPE/CHF: kein Signal | [mittel] BTC/CHF: Signal 'raus', bleibe in Cash | [mittel] ETH/CHF: kein Signal | [mittel] BNB/CHF: kein Signal | [mittel] XRP/CHF: kein Einstieg gegen den langfristigen Trend (200-Tage-Linie) | [mittel] SOL/CHF: kein Signal | [mittel] TRX/CHF: Signal 'raus', bleibe in Cash | [mittel] ZEC/CHF: kein Einstieg (Kursziel 3.08%, erforderlich 8.50% inkl. Geb\u00fchrenpuffer) | [mittel] HYPE/CHF: kein Signal | [kurz] BTC/CHF: Signal 'raus', bleibe in Cash | [kurz] ETH/CHF: Signal 'raus', bleibe in Cash | [kurz] BNB/CHF: Signal 'raus', bleibe in Cash | [kurz] XRP/CHF: Signal 'raus', bleibe in Cash | [kurz] SOL/CHF: Signal 'raus', bleibe in Cash | [kurz] TRX/CHF: Signal 'raus', bleibe in Cash | [kurz] ZEC/CHF: Signal 'raus', bleibe in Cash | [kurz] HYPE/CHF: Signal 'raus', bleibe in Cash",
   "decisions": {
     "lang:BTC/CHF": {
       "symbol": "BTC/CHF",
       "horizon": "lang",
       "timeframe": "1d",
       "checked": {
-        "__dt__": "2026-12-02T13:01:53.985231+00:00"
+        "__dt__": "2026-12-02T13:31:43.570548+00:00"
       },
       "bar": {
         "__dt__": "2026-12-01T00:00:00+00:00"
@@ -155,7 +155,7 @@
       "horizon": "lang",
       "timeframe": "1d",
       "checked": {
-        "__dt__": "2026-12-02T13:01:53.985231+00:00"
+        "__dt__": "2026-12-02T13:31:43.570548+00:00"
       },
       "bar": {
         "__dt__": "2026-12-01T00:00:00+00:00"
@@ -169,7 +169,7 @@
       "horizon": "lang",
       "timeframe": "1d",
       "checked": {
-        "__dt__": "2026-12-02T13:01:53.985231+00:00"
+        "__dt__": "2026-12-02T13:31:43.570548+00:00"
       },
       "bar": {
         "__dt__": "2026-12-01T00:00:00+00:00"
@@ -183,7 +183,7 @@
       "horizon": "lang",
       "timeframe": "1d",
       "checked": {
-        "__dt__": "2026-12-02T13:01:53.985231+00:00"
+        "__dt__": "2026-12-02T13:31:43.570548+00:00"
       },
       "bar": {
         "__dt__": "2026-12-01T00:00:00+00:00"
@@ -197,7 +197,7 @@
       "horizon": "lang",
       "timeframe": "1d",
       "checked": {
-        "__dt__": "2026-12-02T13:01:53.985231+00:00"
+        "__dt__": "2026-12-02T13:31:43.570548+00:00"
       },
       "bar": {
         "__dt__": "2026-12-01T00:00:00+00:00"
@@ -211,7 +211,7 @@
       "horizon": "lang",
       "timeframe": "1d",
       "checked": {
-        "__dt__": "2026-12-02T13:01:53.985231+00:00"
+        "__dt__": "2026-12-02T13:31:43.570548+00:00"
       },
       "bar": {
         "__dt__": "2026-12-01T00:00:00+00:00"
@@ -225,7 +225,7 @@
       "horizon": "lang",
       "timeframe": "1d",
       "checked": {
-        "__dt__": "2026-12-02T13:01:53.985231+00:00"
+        "__dt__": "2026-12-02T13:31:43.570548+00:00"
       },
       "bar": {
         "__dt__": "2026-12-01T00:00:00+00:00"
@@ -239,7 +239,7 @@
       "horizon": "lang",
       "timeframe": "1d",
       "checked": {
-        "__dt__": "2026-12-02T13:01:53.985231+00:00"
+        "__dt__": "2026-12-02T13:31:43.570548+00:00"
       },
       "bar": {
         "__dt__": "2026-12-01T00:00:00+00:00"
@@ -253,7 +253,7 @@
       "horizon": "mittel",
       "timeframe": "4h",
       "checked": {
-        "__dt__": "2026-12-02T13:01:53.985231+00:00"
+        "__dt__": "2026-12-02T13:31:43.570548+00:00"
       },
       "bar": {
         "__dt__": "2026-12-02T08:00:00+00:00"
@@ -267,7 +267,7 @@
       "horizon": "mittel",
       "timeframe": "4h",
       "checked": {
-        "__dt__": "2026-12-02T13:01:53.985231+00:00"
+        "__dt__": "2026-12-02T13:31:43.570548+00:00"
       },
       "bar": {
         "__dt__": "2026-12-02T08:00:00+00:00"
@@ -281,7 +281,7 @@
       "horizon": "mittel",
       "timeframe": "4h",
       "checked": {
-        "__dt__": "2026-12-02T13:01:53.985231+00:00"
+        "__dt__": "2026-12-02T13:31:43.570548+00:00"
       },
       "bar": {
         "__dt__": "2026-12-02T08:00:00+00:00"
@@ -295,7 +295,7 @@
       "horizon": "mittel",
       "timeframe": "4h",
       "checked": {
-        "__dt__": "2026-12-02T13:01:53.985231+00:00"
+        "__dt__": "2026-12-02T13:31:43.570548+00:00"
       },
       "bar": {
         "__dt__": "2026-12-02T08:00:00+00:00"
@@ -309,7 +309,7 @@
       "horizon": "mittel",
       "timeframe": "4h",
       "checked": {
-        "__dt__": "2026-12-02T13:01:53.985231+00:00"
+        "__dt__": "2026-12-02T13:31:43.570548+00:00"
       },
       "bar": {
         "__dt__": "2026-12-02T08:00:00+00:00"
@@ -323,7 +323,7 @@
       "horizon": "mittel",
       "timeframe": "4h",
       "checked": {
-        "__dt__": "2026-12-02T13:01:53.985231+00:00"
+        "__dt__": "2026-12-02T13:31:43.570548+00:00"
       },
       "bar": {
         "__dt__": "2026-12-02T08:00:00+00:00"
@@ -337,13 +337,13 @@
       "horizon": "mittel",
       "timeframe": "4h",
       "checked": {
-        "__dt__": "2026-12-02T13:01:53.985231+00:00"
+        "__dt__": "2026-12-02T13:31:43.570548+00:00"
       },
       "bar": {
         "__dt__": "2026-12-02T08:00:00+00:00"
       },
       "signal": 1,
-      "reason": "ZEC/CHF: kein Einstieg (Kursziel 3.09%, erforderlich 8.50% inkl. Geb\u00fchrenpuffer)",
+      "reason": "ZEC/CHF: kein Einstieg (Kursziel 3.08%, erforderlich 8.50% inkl. Geb\u00fchrenpuffer)",
       "learning": null
     },
     "mittel:HYPE/CHF": {
@@ -351,7 +351,7 @@
       "horizon": "mittel",
       "timeframe": "4h",
       "checked": {
-        "__dt__": "2026-12-02T13:01:53.985231+00:00"
+        "__dt__": "2026-12-02T13:31:43.570548+00:00"
       },
       "bar": {
         "__dt__": "2026-12-02T08:00:00+00:00"
@@ -365,7 +365,7 @@
       "horizon": "kurz",
       "timeframe": "1h",
       "checked": {
-        "__dt__": "2026-12-02T13:01:53.985231+00:00"
+        "__dt__": "2026-12-02T13:31:43.570548+00:00"
       },
       "bar": {
         "__dt__": "2026-12-02T12:00:00+00:00"
@@ -385,7 +385,7 @@
       "horizon": "kurz",
       "timeframe": "1h",
       "checked": {
-        "__dt__": "2026-12-02T13:01:53.985231+00:00"
+        "__dt__": "2026-12-02T13:31:43.570548+00:00"
       },
       "bar": {
         "__dt__": "2026-12-02T12:00:00+00:00"
@@ -405,7 +405,7 @@
       "horizon": "kurz",
       "timeframe": "1h",
       "checked": {
-        "__dt__": "2026-12-02T13:01:53.985231+00:00"
+        "__dt__": "2026-12-02T13:31:43.570548+00:00"
       },
       "bar": {
         "__dt__": "2026-12-02T12:00:00+00:00"
@@ -425,7 +425,7 @@
       "horizon": "kurz",
       "timeframe": "1h",
       "checked": {
-        "__dt__": "2026-12-02T13:01:53.985231+00:00"
+        "__dt__": "2026-12-02T13:31:43.570548+00:00"
       },
       "bar": {
         "__dt__": "2026-12-02T12:00:00+00:00"
@@ -445,7 +445,7 @@
       "horizon": "kurz",
       "timeframe": "1h",
       "checked": {
-        "__dt__": "2026-12-02T13:01:53.985231+00:00"
+        "__dt__": "2026-12-02T13:31:43.570548+00:00"
       },
       "bar": {
         "__dt__": "2026-12-02T12:00:00+00:00"
@@ -465,7 +465,7 @@
       "horizon": "kurz",
       "timeframe": "1h",
       "checked": {
-        "__dt__": "2026-12-02T13:01:53.985231+00:00"
+        "__dt__": "2026-12-02T13:31:43.570548+00:00"
       },
       "bar": {
         "__dt__": "2026-12-02T12:00:00+00:00"
@@ -485,7 +485,7 @@
       "horizon": "kurz",
       "timeframe": "1h",
       "checked": {
-        "__dt__": "2026-12-02T13:01:53.985231+00:00"
+        "__dt__": "2026-12-02T13:31:43.570548+00:00"
       },
       "bar": {
         "__dt__": "2026-12-02T12:00:00+00:00"
@@ -505,7 +505,7 @@
       "horizon": "kurz",
       "timeframe": "1h",
       "checked": {
-        "__dt__": "2026-12-02T13:01:53.985231+00:00"
+        "__dt__": "2026-12-02T13:31:43.570548+00:00"
       },
       "bar": {
         "__dt__": "2026-12-02T12:00:00+00:00"
@@ -524,18 +524,38 @@
   "research": {},
   "news": {
     "fear_greed": 12,
-    "news_score": 0.0,
-    "themes": {},
+    "news_score": -1.0,
+    "themes": {
+      "hack": [
+        "bitcoinmagazine",
+        "coindesk"
+      ]
+    },
     "analysis": {
       "status": "Sprachanalyse ausgeschaltet",
       "items": []
     },
     "blackout": null,
-    "evidence": [],
+    "evidence": [
+      {
+        "theme": "hack",
+        "source": "bitcoinmagazine",
+        "title": "Binance Serves Court Order to Bitcoin Hackers Through 23,444 Tiny Payments",
+        "link": "https://bitcoinmagazine.com/news/binance-court-order-bitcoin-hackers",
+        "published": "2026-12-02T13:30:00+00:00"
+      },
+      {
+        "theme": "hack",
+        "source": "coindesk",
+        "title": "Binance serves North Korean hackers a court order via 23,444 tiny bitcoin payments",
+        "link": "https://www.coindesk.com/markets/2026/12/02/binance-serves-north-korean-hackers-a-court-order-via-23-444-tiny-bitcoin-payments",
+        "published": "2026-12-02T07:03:17+00:00"
+      }
+    ],
     "alerts": []
   },
   "updated": {
-    "__dt__": "2026-12-02T13:02:56.362107+00:00"
+    "__dt__": "2026-12-02T13:32:45.829967+00:00"
   },
   "risk": {
     "peak_equity": 100.03956552260361,
@@ -552,36 +572,36 @@
   },
   "prices": {
     "BTC/CHF": [
-      50828.2,
-      "2026-12-02T13:01:53+00:00"
+      50868.4,
+      "2026-12-02T13:31:43+00:00"
     ],
     "ETH/CHF": [
-      1431.1,
-      "2026-12-02T13:01:53+00:00"
+      1428.16,
+      "2026-12-02T13:31:43+00:00"
     ],
     "BNB/CHF": [
-      478.0838189,
-      "2026-12-02T13:01:53+00:00"
+      478.8477931,
+      "2026-12-02T13:31:43+00:00"
     ],
     "XRP/CHF": [
-      0.7971518973,
-      "2026-12-02T13:01:53+00:00"
+      0.7969181115,
+      "2026-12-02T13:31:43+00:00"
     ],
     "SOL/CHF": [
-      61.3376773,
-      "2026-12-02T13:01:53+00:00"
+      61.482489400000006,
+      "2026-12-02T13:31:43+00:00"
     ],
     "TRX/CHF": [
-      0.24904847304,
-      "2026-12-02T13:01:53+00:00"
+      0.24874655934,
+      "2026-12-02T13:31:43+00:00"
     ],
     "ZEC/CHF": [
-      681.3588697,
-      "2026-12-02T13:01:53+00:00"
+      683.5571157,
+      "2026-12-02T13:31:43+00:00"
     ],
     "HYPE/CHF": [
-      56.6899824,
-      "2026-12-02T13:01:53+00:00"
+      56.8419808,
+      "2026-12-02T13:31:43+00:00"
     ]
   },
   "abgleich": {
@@ -597,9 +617,9 @@
     },
     "interest_paid": 0.0,
     "interest_at": {
-      "__dt__": "2026-12-02T13:01:53.985231+00:00"
+      "__dt__": "2026-12-02T13:31:43.570548+00:00"
     },
-    "quote_usd": 1.176927513034472,
+    "quote_usd": 1.1765951689002365,
     "volume": [
       [
         {
