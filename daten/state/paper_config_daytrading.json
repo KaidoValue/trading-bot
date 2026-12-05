@@ -925,18 +925,38 @@
   },
   "news": {
     "fear_greed": 9,
-    "news_score": 0.0,
-    "themes": {},
+    "news_score": -0.8,
+    "themes": {
+      "verbot": [
+        "coindesk",
+        "cointelegraph"
+      ]
+    },
     "analysis": {
       "status": "Sprachanalyse ausgeschaltet",
       "items": []
     },
     "blackout": null,
-    "evidence": [],
+    "evidence": [
+      {
+        "theme": "verbot",
+        "source": "coindesk",
+        "title": "FinCEN delays U.S. transfer ban on crypto exchange MEXC over money laundering concerns",
+        "link": "https://www.coindesk.com/business/2026/12/05/fincen-delays-u-s-transfer-ban-on-crypto-exchange-mexc-over-money-laundering-concerns",
+        "published": "2026-12-05T14:28:51+00:00"
+      },
+      {
+        "theme": "verbot",
+        "source": "cointelegraph",
+        "title": "FinCEN delays MEXC transfer ban by 30 days as exchange seeks resolution",
+        "link": "https://cointelegraph.com/news/fincen-delays-mexc-transfer-ban-30-days-exchange-seeks-resolution?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published": "2026-12-04T21:48:33+00:00"
+      }
+    ],
     "alerts": []
   },
   "updated": {
-    "__dt__": "2026-12-05T14:03:59.389448+00:00"
+    "__dt__": "2026-12-05T14:33:28.311377+00:00"
   },
   "risk": {
     "peak_equity": 100.0,
@@ -953,36 +973,36 @@
   },
   "prices": {
     "BTC/CHF": [
-      36369.6,
-      "2026-12-05T14:02:56+00:00"
+      37315.6,
+      "2026-12-05T14:32:56+00:00"
     ],
     "ETH/CHF": [
-      1104.91,
-      "2026-12-05T14:02:56+00:00"
+      1138.15,
+      "2026-12-05T14:32:56+00:00"
     ],
     "BNB/CHF": [
-      359.9549014,
-      "2026-12-05T14:02:56+00:00"
+      365.24215159999994,
+      "2026-12-05T14:32:56+00:00"
     ],
     "XRP/CHF": [
-      0.6252340084,
-      "2026-12-05T14:02:56+00:00"
+      0.6333203331999999,
+      "2026-12-05T14:32:56+00:00"
     ],
     "SOL/CHF": [
-      47.3378972,
-      "2026-12-05T14:02:56+00:00"
+      48.1658744,
+      "2026-12-05T14:32:56+00:00"
     ],
     "TRX/CHF": [
-      0.22038097176000002,
-      "2026-12-05T14:02:56+00:00"
+      0.21950477619999997,
+      "2026-12-05T14:32:56+00:00"
     ],
     "ZEC/CHF": [
-      691.9288364,
-      "2026-12-05T14:02:56+00:00"
+      692.3565608,
+      "2026-12-05T14:32:56+00:00"
     ],
     "HYPE/CHF": [
-      49.0524172,
-      "2026-12-05T14:02:56+00:00"
+      49.821737199999994,
+      "2026-12-05T14:32:56+00:00"
     ]
   },
   "abgleich": {
@@ -995,9 +1015,9 @@
     "positions": {},
     "interest_paid": 0.0,
     "interest_at": {
-      "__dt__": "2026-12-05T14:02:56.729042+00:00"
+      "__dt__": "2026-12-05T14:32:56.909049+00:00"
     },
-    "quote_usd": 1.1665072440099853,
+    "quote_usd": 1.1655555037530887,
     "volume": []
   }
 }
