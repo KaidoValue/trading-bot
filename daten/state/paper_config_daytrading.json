@@ -3,28 +3,28 @@
   "closed": [],
   "last_bar": {
     "kurz:BTC/CHF": {
-      "__dt__": "2026-12-10T03:00:00+00:00"
+      "__dt__": "2026-12-10T04:00:00+00:00"
     },
     "kurz:ETH/CHF": {
-      "__dt__": "2026-12-10T03:00:00+00:00"
+      "__dt__": "2026-12-10T04:00:00+00:00"
     },
     "kurz:BNB/CHF": {
-      "__dt__": "2026-12-10T03:00:00+00:00"
+      "__dt__": "2026-12-10T04:00:00+00:00"
     },
     "kurz:XRP/CHF": {
-      "__dt__": "2026-12-10T03:00:00+00:00"
+      "__dt__": "2026-12-10T04:00:00+00:00"
     },
     "kurz:SOL/CHF": {
-      "__dt__": "2026-12-10T03:00:00+00:00"
+      "__dt__": "2026-12-10T04:00:00+00:00"
     },
     "kurz:TRX/CHF": {
-      "__dt__": "2026-12-10T03:00:00+00:00"
+      "__dt__": "2026-12-10T04:00:00+00:00"
     },
     "kurz:ZEC/CHF": {
-      "__dt__": "2026-12-10T03:00:00+00:00"
+      "__dt__": "2026-12-10T04:00:00+00:00"
     },
     "kurz:HYPE/CHF": {
-      "__dt__": "2026-12-10T03:00:00+00:00"
+      "__dt__": "2026-12-10T04:00:00+00:00"
     },
     "mittel:BTC/CHF": {
       "__dt__": "2026-12-10T00:00:00+00:00"
@@ -75,17 +75,17 @@
       "__dt__": "2026-12-09T00:00:00+00:00"
     }
   },
-  "note": "[kurz] BTC/CHF: Signal 'raus', bleibe in Cash | [kurz] ETH/CHF: Signal 'raus', bleibe in Cash | [kurz] BNB/CHF: Signal 'raus', bleibe in Cash | [kurz] XRP/CHF: Signal 'raus', bleibe in Cash | [kurz] SOL/CHF: Signal 'raus', bleibe in Cash | [kurz] TRX/CHF: Signal 'raus', bleibe in Cash | [kurz] ZEC/CHF: Signal 'raus', bleibe in Cash | [kurz] HYPE/CHF: Signal 'raus', bleibe in Cash | [mittel] BTC/CHF: Signal 'raus', bleibe in Cash | [mittel] ETH/CHF: Signal 'raus', bleibe in Cash | [mittel] BNB/CHF: Signal 'raus', bleibe in Cash | [mittel] XRP/CHF: Signal 'raus', bleibe in Cash | [mittel] SOL/CHF: Signal 'raus', bleibe in Cash | [mittel] TRX/CHF: Signal 'raus', bleibe in Cash | [mittel] ZEC/CHF: Signal 'raus', bleibe in Cash | [mittel] HYPE/CHF: Signal 'raus', bleibe in Cash",
+  "note": "[kurz] BTC/CHF: Signal 'raus', bleibe in Cash | [kurz] ETH/CHF: Signal 'raus', bleibe in Cash | [kurz] BNB/CHF: Signal 'raus', bleibe in Cash | [kurz] XRP/CHF: Signal 'raus', bleibe in Cash | [kurz] SOL/CHF: Signal 'raus', bleibe in Cash | [kurz] TRX/CHF: Signal 'raus', bleibe in Cash | [kurz] ZEC/CHF: Signal 'raus', bleibe in Cash | [kurz] HYPE/CHF: Signal 'raus', bleibe in Cash",
   "decisions": {
     "kurz:BTC/CHF": {
       "symbol": "BTC/CHF",
       "horizon": "kurz",
       "timeframe": "1h",
       "checked": {
-        "__dt__": "2026-12-10T04:02:56.501104+00:00"
+        "__dt__": "2026-12-10T05:02:59.192254+00:00"
       },
       "bar": {
-        "__dt__": "2026-12-10T03:00:00+00:00"
+        "__dt__": "2026-12-10T04:00:00+00:00"
       },
       "signal": -1,
       "reason": "BTC/CHF: Signal 'raus', bleibe in Cash",
@@ -97,19 +97,19 @@
         "simulated_closed": 0,
         "research": {
           "status": "Modell in Forward-Probe",
-          "completed": 1089,
-          "pending": 8,
+          "completed": 1090,
+          "pending": 7,
           "invalid": 0,
           "journal": "daten/research/config_daytrading_kurz_35786b62a2d8dfda.json",
           "candidate": "47d830993967deb5",
           "active": null,
           "report": {
-            "cases": 230,
+            "cases": 231,
             "blocks": 14,
             "accepted": false,
             "reason": "Forward-Probe sammelt neue Ergebnisse"
           },
-          "probability": 0.04730887275658892,
+          "probability": 0.04205552353795322,
           "active_probability": null
         }
       }
@@ -119,10 +119,10 @@
       "horizon": "kurz",
       "timeframe": "1h",
       "checked": {
-        "__dt__": "2026-12-10T04:02:56.501104+00:00"
+        "__dt__": "2026-12-10T05:02:59.192254+00:00"
       },
       "bar": {
-        "__dt__": "2026-12-10T03:00:00+00:00"
+        "__dt__": "2026-12-10T04:00:00+00:00"
       },
       "signal": -1,
       "reason": "ETH/CHF: Signal 'raus', bleibe in Cash",
@@ -134,19 +134,19 @@
         "simulated_closed": 0,
         "research": {
           "status": "Modell in Forward-Probe",
-          "completed": 1089,
-          "pending": 8,
+          "completed": 1090,
+          "pending": 7,
           "invalid": 0,
           "journal": "daten/research/config_daytrading_kurz_35786b62a2d8dfda.json",
           "candidate": "47d830993967deb5",
           "active": null,
           "report": {
-            "cases": 230,
+            "cases": 231,
             "blocks": 14,
             "accepted": false,
             "reason": "Forward-Probe sammelt neue Ergebnisse"
           },
-          "probability": 0.03165775699493617,
+          "probability": 0.03557220546334216,
           "active_probability": null
         }
       }
@@ -156,10 +156,10 @@
       "horizon": "kurz",
       "timeframe": "1h",
       "checked": {
-        "__dt__": "2026-12-10T04:02:56.501104+00:00"
+        "__dt__": "2026-12-10T05:02:59.192254+00:00"
       },
       "bar": {
-        "__dt__": "2026-12-10T03:00:00+00:00"
+        "__dt__": "2026-12-10T04:00:00+00:00"
       },
       "signal": -1,
       "reason": "BNB/CHF: Signal 'raus', bleibe in Cash",
@@ -171,19 +171,19 @@
         "simulated_closed": 0,
         "research": {
           "status": "Modell in Forward-Probe",
-          "completed": 1089,
-          "pending": 8,
+          "completed": 1090,
+          "pending": 7,
           "invalid": 0,
           "journal": "daten/research/config_daytrading_kurz_35786b62a2d8dfda.json",
           "candidate": "47d830993967deb5",
           "active": null,
           "report": {
-            "cases": 230,
+            "cases": 231,
             "blocks": 14,
             "accepted": false,
             "reason": "Forward-Probe sammelt neue Ergebnisse"
           },
-          "probability": 0.02758457274020009,
+          "probability": 0.0276362106378402,
           "active_probability": null
         }
       }
@@ -193,10 +193,10 @@
       "horizon": "kurz",
       "timeframe": "1h",
       "checked": {
-        "__dt__": "2026-12-10T04:02:56.501104+00:00"
+        "__dt__": "2026-12-10T05:02:59.192254+00:00"
       },
       "bar": {
-        "__dt__": "2026-12-10T03:00:00+00:00"
+        "__dt__": "2026-12-10T04:00:00+00:00"
       },
       "signal": -1,
       "reason": "XRP/CHF: Signal 'raus', bleibe in Cash",
@@ -208,19 +208,19 @@
         "simulated_closed": 0,
         "research": {
           "status": "Modell in Forward-Probe",
-          "completed": 1089,
-          "pending": 8,
+          "completed": 1090,
+          "pending": 7,
           "invalid": 0,
           "journal": "daten/research/config_daytrading_kurz_35786b62a2d8dfda.json",
           "candidate": "47d830993967deb5",
           "active": null,
           "report": {
-            "cases": 230,
+            "cases": 231,
             "blocks": 14,
             "accepted": false,
             "reason": "Forward-Probe sammelt neue Ergebnisse"
           },
-          "probability": 0.0336472643436864,
+          "probability": 0.03176789972464836,
           "active_probability": null
         }
       }
@@ -230,10 +230,10 @@
       "horizon": "kurz",
       "timeframe": "1h",
       "checked": {
-        "__dt__": "2026-12-10T04:02:56.501104+00:00"
+        "__dt__": "2026-12-10T05:02:59.192254+00:00"
       },
       "bar": {
-        "__dt__": "2026-12-10T03:00:00+00:00"
+        "__dt__": "2026-12-10T04:00:00+00:00"
       },
       "signal": -1,
       "reason": "SOL/CHF: Signal 'raus', bleibe in Cash",
@@ -245,19 +245,19 @@
         "simulated_closed": 0,
         "research": {
           "status": "Modell in Forward-Probe",
-          "completed": 1089,
-          "pending": 8,
+          "completed": 1090,
+          "pending": 7,
           "invalid": 0,
           "journal": "daten/research/config_daytrading_kurz_35786b62a2d8dfda.json",
           "candidate": "47d830993967deb5",
           "active": null,
           "report": {
-            "cases": 230,
+            "cases": 231,
             "blocks": 14,
             "accepted": false,
             "reason": "Forward-Probe sammelt neue Ergebnisse"
           },
-          "probability": 0.045835561651263755,
+          "probability": 0.045458934664098644,
           "active_probability": null
         }
       }
@@ -267,10 +267,10 @@
       "horizon": "kurz",
       "timeframe": "1h",
       "checked": {
-        "__dt__": "2026-12-10T04:02:56.501104+00:00"
+        "__dt__": "2026-12-10T05:02:59.192254+00:00"
       },
       "bar": {
-        "__dt__": "2026-12-10T03:00:00+00:00"
+        "__dt__": "2026-12-10T04:00:00+00:00"
       },
       "signal": -1,
       "reason": "TRX/CHF: Signal 'raus', bleibe in Cash",
@@ -282,19 +282,19 @@
         "simulated_closed": 0,
         "research": {
           "status": "Modell in Forward-Probe",
-          "completed": 1089,
-          "pending": 8,
+          "completed": 1090,
+          "pending": 7,
           "invalid": 0,
           "journal": "daten/research/config_daytrading_kurz_35786b62a2d8dfda.json",
           "candidate": "47d830993967deb5",
           "active": null,
           "report": {
-            "cases": 230,
+            "cases": 231,
             "blocks": 14,
             "accepted": false,
             "reason": "Forward-Probe sammelt neue Ergebnisse"
           },
-          "probability": 0.010385588914958143,
+          "probability": 0.011342346522630185,
           "active_probability": null
         }
       }
@@ -304,10 +304,10 @@
       "horizon": "kurz",
       "timeframe": "1h",
       "checked": {
-        "__dt__": "2026-12-10T04:02:56.501104+00:00"
+        "__dt__": "2026-12-10T05:02:59.192254+00:00"
       },
       "bar": {
-        "__dt__": "2026-12-10T03:00:00+00:00"
+        "__dt__": "2026-12-10T04:00:00+00:00"
       },
       "signal": -1,
       "reason": "ZEC/CHF: Signal 'raus', bleibe in Cash",
@@ -319,19 +319,19 @@
         "simulated_closed": 0,
         "research": {
           "status": "Modell in Forward-Probe",
-          "completed": 1089,
+          "completed": 1090,
           "pending": 8,
           "invalid": 0,
           "journal": "daten/research/config_daytrading_kurz_35786b62a2d8dfda.json",
           "candidate": "47d830993967deb5",
           "active": null,
           "report": {
-            "cases": 230,
+            "cases": 231,
             "blocks": 14,
             "accepted": false,
             "reason": "Forward-Probe sammelt neue Ergebnisse"
           },
-          "probability": 0.08511912427091096,
+          "probability": 0.09455271883709543,
           "active_probability": null
         }
       }
@@ -341,10 +341,10 @@
       "horizon": "kurz",
       "timeframe": "1h",
       "checked": {
-        "__dt__": "2026-12-10T04:02:56.501104+00:00"
+        "__dt__": "2026-12-10T05:02:59.192254+00:00"
       },
       "bar": {
-        "__dt__": "2026-12-10T03:00:00+00:00"
+        "__dt__": "2026-12-10T04:00:00+00:00"
       },
       "signal": -1,
       "reason": "HYPE/CHF: Signal 'raus', bleibe in Cash",
@@ -356,19 +356,19 @@
         "simulated_closed": 0,
         "research": {
           "status": "Modell in Forward-Probe",
-          "completed": 1089,
+          "completed": 1090,
           "pending": 8,
           "invalid": 0,
           "journal": "daten/research/config_daytrading_kurz_35786b62a2d8dfda.json",
           "candidate": "47d830993967deb5",
           "active": null,
           "report": {
-            "cases": 230,
+            "cases": 231,
             "blocks": 14,
             "accepted": false,
             "reason": "Forward-Probe sammelt neue Ergebnisse"
           },
-          "probability": 0.03785188321884913,
+          "probability": 0.042074214093266865,
           "active_probability": null
         }
       }
@@ -929,14 +929,14 @@
   "research": {
     "kurz": {
       "status": "Modell in Forward-Probe",
-      "completed": 1089,
+      "completed": 1090,
       "pending": 8,
       "invalid": 0,
       "journal": "daten/research/config_daytrading_kurz_35786b62a2d8dfda.json",
       "candidate": "47d830993967deb5",
       "active": null,
       "report": {
-        "cases": 230,
+        "cases": 231,
         "blocks": 14,
         "accepted": false,
         "reason": "Forward-Probe sammelt neue Ergebnisse"
@@ -981,7 +981,7 @@
     "alerts": []
   },
   "updated": {
-    "__dt__": "2026-12-10T04:33:28.917673+00:00"
+    "__dt__": "2026-12-10T05:04:01.953764+00:00"
   },
   "risk": {
     "peak_equity": 100.0,
@@ -998,36 +998,36 @@
   },
   "prices": {
     "BTC/CHF": [
-      41682.6,
-      "2026-12-10T04:32:57+00:00"
+      41586.7,
+      "2026-12-10T05:02:59+00:00"
     ],
     "ETH/CHF": [
-      1265.25,
-      "2026-12-10T04:32:57+00:00"
+      1264.32,
+      "2026-12-10T05:02:59+00:00"
     ],
     "BNB/CHF": [
-      384.77841479999995,
-      "2026-12-10T04:32:57+00:00"
+      383.9449677,
+      "2026-12-10T05:02:59+00:00"
     ],
     "XRP/CHF": [
-      0.6936150689999999,
-      "2026-12-10T04:32:57+00:00"
+      0.6947083983,
+      "2026-12-10T05:02:59+00:00"
     ],
     "SOL/CHF": [
-      52.10434349999999,
-      "2026-12-10T04:32:57+00:00"
+      51.953174700000005,
+      "2026-12-10T05:02:59+00:00"
     ],
     "TRX/CHF": [
-      0.23102920817999997,
-      "2026-12-10T04:32:57+00:00"
+      0.23128078995,
+      "2026-12-10T05:02:59+00:00"
     ],
     "ZEC/CHF": [
-      683.9879273999999,
-      "2026-12-10T04:32:57+00:00"
+      676.0311936,
+      "2026-12-10T05:02:59+00:00"
     ],
     "HYPE/CHF": [
-      53.9734428,
-      "2026-12-10T04:32:57+00:00"
+      53.8558776,
+      "2026-12-10T05:02:59+00:00"
     ]
   },
   "abgleich": {
@@ -1040,9 +1040,9 @@
     "positions": {},
     "interest_paid": 0.0,
     "interest_at": {
-      "__dt__": "2026-12-10T04:32:57.016336+00:00"
+      "__dt__": "2026-12-10T05:02:59.192254+00:00"
     },
-    "quote_usd": 1.1716873469483404,
+    "quote_usd": 1.1720169239243814,
     "volume": []
   }
 }
