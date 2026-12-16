@@ -14,15 +14,6 @@
  },
  "history": [
   {
-   "t": "2026-11-04T08:35:25.768794+00:00",
-   "r": {
-    "config_langfrist": 0.0,
-    "config_daytrading": 0.0,
-    "config_risiko": 0.002837959638335441
-   },
-   "equity": 99.49513040037023
-  },
-  {
    "t": "2026-11-04T09:05:57.504281+00:00",
    "r": {
     "config_langfrist": 0.0,
@@ -18006,6 +17997,15 @@
   },
   {
    "t": "2026-12-16T08:35:17.775823+00:00",
+   "r": {
+    "config_langfrist": 0.0,
+    "config_daytrading": 0.0,
+    "config_risiko": 0.0
+   },
+   "equity": 94.01400876216368
+  },
+  {
+   "t": "2026-12-16T09:05:48.937811+00:00",
    "r": {
     "config_langfrist": 0.0,
     "config_daytrading": 0.0,
