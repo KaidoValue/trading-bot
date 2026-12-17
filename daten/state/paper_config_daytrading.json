@@ -75,7 +75,7 @@
       "__dt__": "2026-12-16T00:00:00+00:00"
     }
   },
-  "note": "[kurz] BTC/CHF: Signal 'raus', bleibe in Cash | [kurz] ETH/CHF: Signal 'raus', bleibe in Cash | [kurz] BNB/CHF: Signal 'raus', bleibe in Cash | [kurz] XRP/CHF: Signal 'raus', bleibe in Cash | [kurz] SOL/CHF: Signal 'raus', bleibe in Cash | [kurz] TRX/CHF: Signal 'raus', bleibe in Cash | [kurz] ZEC/CHF: Signal 'raus', bleibe in Cash | [kurz] HYPE/CHF: Signal 'raus', bleibe in Cash | [mittel] BTC/CHF: Signal 'raus', bleibe in Cash | [mittel] ETH/CHF: Signal 'raus', bleibe in Cash | [mittel] BNB/CHF: Signal 'raus', bleibe in Cash | [mittel] XRP/CHF: Signal 'raus', bleibe in Cash | [mittel] SOL/CHF: Signal 'raus', bleibe in Cash | [mittel] TRX/CHF: Signal 'raus', bleibe in Cash | [mittel] ZEC/CHF: Signal 'raus', bleibe in Cash | [mittel] HYPE/CHF: Signal 'raus', bleibe in Cash",
+  "note": "[lang] BNB/CHF: keine Kerzen, Signal ausgesetzt",
   "decisions": {
     "kurz:BTC/CHF": {
       "symbol": "BTC/CHF",
@@ -738,32 +738,12 @@
       "horizon": "lang",
       "timeframe": "1d",
       "checked": {
-        "__dt__": "2026-12-17T00:02:56.156030+00:00"
+        "__dt__": "2026-12-17T16:32:57.553434+00:00"
       },
-      "bar": {
-        "__dt__": "2026-12-16T00:00:00+00:00"
-      },
-      "signal": 0,
-      "reason": "Kein Signal",
-      "learning": {
-        "reason": "4/9 Strategien positiv gewichtet",
-        "score": 0.25287355584752685,
-        "threshold": 0.5,
-        "active_members": 4,
-        "simulated_closed": 15,
-        "research": {
-          "status": "Sammelt Lernf\u00e4lle",
-          "completed": 48,
-          "pending": 5,
-          "invalid": 0,
-          "journal": "daten/research/config_daytrading_lang_8b4b83b791306431.json",
-          "candidate": null,
-          "active": null,
-          "report": {},
-          "probability": null,
-          "active_probability": null
-        }
-      }
+      "bar": null,
+      "signal": null,
+      "reason": "Keine Kerzen, Signal ausgesetzt",
+      "learning": null
     },
     "lang:XRP/CHF": {
       "symbol": "XRP/CHF",
@@ -978,23 +958,10 @@
     },
     "blackout": null,
     "evidence": [],
-    "alerts": [
-      {
-        "who": "powell (fed)",
-        "title": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
-        "source": "federalreserve",
-        "published": "2026-12-17T16:00:00+00:00"
-      },
-      {
-        "who": "powell (fed)",
-        "title": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
-        "source": "federalreserve",
-        "published": "2026-12-17T16:00:00+00:00"
-      }
-    ]
+    "alerts": []
   },
   "updated": {
-    "__dt__": "2026-12-17T16:04:04.501641+00:00"
+    "__dt__": "2026-12-17T16:33:38.135973+00:00"
   },
   "risk": {
     "peak_equity": 100.0,
@@ -1011,36 +978,36 @@
   },
   "prices": {
     "BTC/CHF": [
-      39545.3,
-      "2026-12-17T16:02:56+00:00"
+      39539.8,
+      "2026-12-17T16:32:57+00:00"
     ],
     "ETH/CHF": [
-      1271.8,
-      "2026-12-17T16:02:56+00:00"
+      1273.67,
+      "2026-12-17T16:32:57+00:00"
     ],
     "BNB/CHF": [
-      382.29520229999997,
-      "2026-12-17T16:02:56+00:00"
+      382.7050338,
+      "2026-12-17T16:32:57+00:00"
     ],
     "XRP/CHF": [
-      0.6668113389,
-      "2026-12-17T16:02:56+00:00"
+      0.6658881712,
+      "2026-12-17T16:32:57+00:00"
     ],
     "SOL/CHF": [
-      49.615206300000004,
-      "2026-12-17T16:02:56+00:00"
+      49.778319800000006,
+      "2026-12-17T16:32:57+00:00"
     ],
     "TRX/CHF": [
-      0.24372807429,
-      "2026-12-17T16:02:56+00:00"
+      0.24382169754,
+      "2026-12-17T16:32:57+00:00"
     ],
     "ZEC/CHF": [
-      571.84806,
-      "2026-12-17T16:02:56+00:00"
+      574.3398392,
+      "2026-12-17T16:32:57+00:00"
     ],
     "HYPE/CHF": [
-      57.037064099999995,
-      "2026-12-17T16:02:56+00:00"
+      57.1612498,
+      "2026-12-17T16:32:57+00:00"
     ]
   },
   "abgleich": {
@@ -1053,9 +1020,9 @@
     "positions": {},
     "interest_paid": 0.0,
     "interest_at": {
-      "__dt__": "2026-12-17T16:02:56.958794+00:00"
+      "__dt__": "2026-12-17T16:32:57.553434+00:00"
     },
-    "quote_usd": 1.1506552981923206,
+    "quote_usd": 1.1513044279168299,
     "volume": []
   }
 }
