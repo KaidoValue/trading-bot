@@ -1,0 +1,1 @@
+2026-12-23 02:35:20,852 WARNING Märkte nicht abrufbar, nutze alle Symbole: kraken GET https://api.kraken.com/0/public/AssetPairs

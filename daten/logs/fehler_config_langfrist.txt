@@ -28,3 +28,7 @@
 2026-11-12 20:01 UTC | NetworkError | Minutenkerzen HYPE/CHF: kraken GET https://api.kraken.com/0/public/OHLC?pair=HYPEUSD&interval=1
 2026-11-14 07:32 UTC | NetworkError | Kerzen BNB/CHF 1d: kraken GET https://api.kraken.com/0/public/OHLC?pair=USDCHF&interval=1440
 2026-11-14 07:32 UTC | RequestTimeout | Kerzen BNB/CHF 4h: kraken GET https://api.kraken.com/0/public/OHLC?pair=BNBUSD&interval=240
+2026-12-23 02:32 UTC | RequestTimeout | Kurs ETH/CHF: kraken GET https://api.kraken.com/0/public/Ticker?pair=ETHCHF
+2026-12-23 02:32 UTC | RequestTimeout | Kurs SOL/CHF: kraken GET https://api.kraken.com/0/public/Ticker?pair=SOLUSD
+2026-12-23 02:32 UTC | RequestTimeout | Kerzen BNB/CHF 4h: kraken GET https://api.kraken.com/0/public/OHLC?pair=BNBUSD&interval=240
+2026-12-23 02:33 UTC | RequestTimeout | Lern-Tageskerzen ZEC/CHF: kraken GET https://api.kraken.com/0/public/OHLC?pair=XZECZUSD&interval=1440

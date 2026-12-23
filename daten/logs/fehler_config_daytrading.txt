@@ -22,3 +22,4 @@
 2026-11-11 14:03 UTC | ExchangeNotAvailable | Kerzen HYPE/CHF 1h: kraken {"error":["EGeneral:Internal error"]}
 2026-11-11 14:03 UTC | ExchangeNotAvailable | Lern-Tageskerzen BTC/CHF: kraken {"error":["EGeneral:Internal error"]}
 2026-12-17 16:33 UTC | RequestTimeout | Kerzen BNB/CHF 1d: kraken GET https://api.kraken.com/0/public/OHLC?pair=BNBUSD&interval=1440
+2026-12-23 02:34 UTC | RequestTimeout | Kerzen BNB/CHF 4h: kraken GET https://api.kraken.com/0/public/OHLC?pair=BNBUSD&interval=240
