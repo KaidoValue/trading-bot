@@ -1,6 +1,6 @@
 # 📈 Trading-Bot: Übersicht (Demo mit Spielgeld)
 
-Stand: **29.12.2026 21:06** Schweizer Zeit · wird jede Stunde automatisch aktualisiert
+Stand: **29.12.2026 21:35** Schweizer Zeit · wird jede Stunde automatisch aktualisiert
 
 > 🖥️ **[Zur Trading-Oberfläche](https://kaidovalue.github.io/trading-bot/)** (übersichtlich, mit Live-Chart)
 
@@ -28,7 +28,7 @@ Stand: **29.12.2026 21:06** Schweizer Zeit · wird jede Stunde automatisch aktua
 | Hebel | ohne | ohne | 3× (Zinsen bisher 0.36 CHF) |
 | Hebel aktuell | – | – | 0.12× (erlaubt 3×) |
 | Buchhaltung | ✅ stimmt (Abweichung 0.00 CHF) | ✅ stimmt (Abweichung 0.00 CHF) | ✅ stimmt (Abweichung 0.00 CHF) |
-| Letzter Durchlauf | 29.12.2026 21:02 (vor 3 Min.) | 29.12.2026 21:04 (vor 2 Min.) | 29.12.2026 21:05 (vor 1 Min.) |
+| Letzter Durchlauf | 29.12.2026 21:32 (vor 2 Min.) | 29.12.2026 21:33 (vor 1 Min.) | 29.12.2026 21:34 (vor 1 Min.) |
 
 ## 4️⃣ Chef-Bot (verteilt auf die drei Stile)
 
@@ -52,14 +52,14 @@ Er handelt nicht selbst, sondern legt sein eigenes Kapital anteilig in die Stile
 
 | Coin | Kurs jetzt | 24 Std. | Live-Chart |
 |---|---|---|---|
-| **BTC** | 41'554.10 CHF | 🔴 -1.99 % | [öffnen](https://www.tradingview.com/chart/?symbol=KRAKEN:BTCCHF) |
-| **ETH** | 1'324.28 CHF | 🔴 -2.75 % | [öffnen](https://www.tradingview.com/chart/?symbol=KRAKEN:ETHCHF) |
-| **BNB** | 397.00 CHF | 🔴 -1.27 % | [öffnen](https://www.tradingview.com/chart/?symbol=KRAKEN:BNBUSD) |
-| **XRP** | 0.65 CHF | 🔴 -3.17 % | [öffnen](https://www.tradingview.com/chart/?symbol=KRAKEN:XRPUSD) |
-| **SOL** | 51.21 CHF | 🔴 -1.88 % | [öffnen](https://www.tradingview.com/chart/?symbol=KRAKEN:SOLUSD) |
-| **TRX** | 0.25 CHF | 🟢 +0.79 % | [öffnen](https://www.tradingview.com/chart/?symbol=KRAKEN:TRXUSD) |
-| **ZEC** | 732.29 CHF | 🟢 +3.15 % | [öffnen](https://www.tradingview.com/chart/?symbol=KRAKEN:ZECUSD) |
-| **HYPE** | 56.06 CHF | 🔴 -6.37 % | [öffnen](https://www.tradingview.com/chart/?symbol=KRAKEN:HYPEUSD) |
+| **BTC** | 41'604.90 CHF | 🔴 -1.87 % | [öffnen](https://www.tradingview.com/chart/?symbol=KRAKEN:BTCCHF) |
+| **ETH** | 1'330.53 CHF | 🔴 -2.29 % | [öffnen](https://www.tradingview.com/chart/?symbol=KRAKEN:ETHCHF) |
+| **BNB** | 397.31 CHF | 🔴 -1.23 % | [öffnen](https://www.tradingview.com/chart/?symbol=KRAKEN:BNBUSD) |
+| **XRP** | 0.65 CHF | 🔴 -3.21 % | [öffnen](https://www.tradingview.com/chart/?symbol=KRAKEN:XRPUSD) |
+| **SOL** | 51.20 CHF | 🔴 -1.93 % | [öffnen](https://www.tradingview.com/chart/?symbol=KRAKEN:SOLUSD) |
+| **TRX** | 0.25 CHF | 🟢 +0.77 % | [öffnen](https://www.tradingview.com/chart/?symbol=KRAKEN:TRXUSD) |
+| **ZEC** | 734.13 CHF | 🟢 +3.37 % | [öffnen](https://www.tradingview.com/chart/?symbol=KRAKEN:ZECUSD) |
+| **HYPE** | 56.06 CHF | 🔴 -6.41 % | [öffnen](https://www.tradingview.com/chart/?symbol=KRAKEN:HYPEUSD) |
 
 ## 1️⃣ Langfrist-Bot (Hauptbot)
 
@@ -69,7 +69,7 @@ _Schwerpunkt langfristig (200-Tage-Linie, Wochen bis Monate), handelt auch mitte
 
 | Coin | Gekauft am | Einstiegskurs | Kurs jetzt | Menge | Einsatz | Wert jetzt | Gewinn / Verlust | Stop-Loss |
 |---|---|---|---|---|---|---|---|---|
-| **HYPE** long (lang) | 27.12.2026 01:01 | 60.01 | 56.06 | 0.166995 | 10.02 CHF | 9.36 CHF | 🔴 -0.66 CHF (-6.57 %) | 31.57 (-44 %) |
+| **HYPE** long (lang) | 27.12.2026 01:01 | 60.01 | 56.06 | 0.166995 | 10.02 CHF | 9.36 CHF | 🔴 -0.66 CHF (-6.59 %) | 31.57 (-44 %) |
 
 **Signale jetzt**
 
@@ -90,30 +90,30 @@ _Schwerpunkt langfristig (200-Tage-Linie, Wochen bis Monate), handelt auch mitte
 
 | Coin | Horizont | Geprüft (CH) | Begründung |
 |---|---|---|---|
-| BTC/CHF | lang | 29.12.2026 21:01 | BTC/CHF: Signal 'raus', bleibe in Cash |
-| ETH/CHF | lang | 29.12.2026 21:01 | ETH/CHF: Signal 'raus', bleibe in Cash |
-| BNB/CHF | lang | 29.12.2026 21:01 | BNB/CHF: Signal 'raus', bleibe in Cash |
-| XRP/CHF | lang | 29.12.2026 21:01 | XRP/CHF: Signal 'raus', bleibe in Cash |
-| SOL/CHF | lang | 29.12.2026 21:01 | SOL/CHF: Signal 'raus', bleibe in Cash |
-| TRX/CHF | lang | 29.12.2026 21:01 | TRX/CHF: Signal 'raus', bleibe in Cash |
-| ZEC/CHF | lang | 29.12.2026 21:01 | Kein Signal |
-| HYPE/CHF | lang | 29.12.2026 21:01 | HYPE/CHF: Position offen, Signal bestätigt |
-| BTC/CHF | mittel | 29.12.2026 21:01 | BTC/CHF: Signal 'raus', bleibe in Cash |
-| ETH/CHF | mittel | 29.12.2026 21:01 | ETH/CHF: Signal 'raus', bleibe in Cash |
-| BNB/CHF | mittel | 29.12.2026 21:01 | Kein Signal |
-| XRP/CHF | mittel | 29.12.2026 21:01 | XRP/CHF: Signal 'raus', bleibe in Cash |
-| SOL/CHF | mittel | 29.12.2026 21:01 | SOL/CHF: Signal 'raus', bleibe in Cash |
-| TRX/CHF | mittel | 29.12.2026 21:01 | Kein Signal |
-| ZEC/CHF | mittel | 29.12.2026 21:01 | Kein Signal |
-| HYPE/CHF | mittel | 29.12.2026 21:01 | HYPE/CHF: Position gehört zum Horizont «lang» |
-| BTC/CHF | kurz | 29.12.2026 21:01 | BTC/CHF: Signal 'raus', bleibe in Cash · KI: Keine simulierten Ausführungen: Filter, Kapital und Mindestorder prüfen |
-| ETH/CHF | kurz | 29.12.2026 21:01 | ETH/CHF: Signal 'raus', bleibe in Cash · KI: Keine simulierten Ausführungen: Filter, Kapital und Mindestorder prüfen |
-| BNB/CHF | kurz | 29.12.2026 21:01 | BNB/CHF: Signal 'raus', bleibe in Cash · KI: Keine simulierten Ausführungen: Filter, Kapital und Mindestorder prüfen |
-| XRP/CHF | kurz | 29.12.2026 21:01 | XRP/CHF: Signal 'raus', bleibe in Cash · KI: Keine simulierten Ausführungen: Filter, Kapital und Mindestorder prüfen |
-| SOL/CHF | kurz | 29.12.2026 21:01 | SOL/CHF: Signal 'raus', bleibe in Cash · KI: Keine simulierten Ausführungen: Filter, Kapital und Mindestorder prüfen |
-| TRX/CHF | kurz | 29.12.2026 21:01 | TRX/CHF: Signal 'raus', bleibe in Cash · KI: Keine simulierten Ausführungen: Filter, Kapital und Mindestorder prüfen |
-| ZEC/CHF | kurz | 29.12.2026 21:01 | ZEC/CHF: Signal 'raus', bleibe in Cash · KI: Keine simulierten Ausführungen: Filter, Kapital und Mindestorder prüfen |
-| HYPE/CHF | kurz | 29.12.2026 21:01 | HYPE/CHF: Position gehört zum Horizont «lang» · KI: Keine simulierten Ausführungen: Filter, Kapital und Mindestorder prüfen |
+| BTC/CHF | lang | 29.12.2026 21:31 | BTC/CHF: Signal 'raus', bleibe in Cash |
+| ETH/CHF | lang | 29.12.2026 21:31 | ETH/CHF: Signal 'raus', bleibe in Cash |
+| BNB/CHF | lang | 29.12.2026 21:31 | BNB/CHF: Signal 'raus', bleibe in Cash |
+| XRP/CHF | lang | 29.12.2026 21:31 | XRP/CHF: Signal 'raus', bleibe in Cash |
+| SOL/CHF | lang | 29.12.2026 21:31 | SOL/CHF: Signal 'raus', bleibe in Cash |
+| TRX/CHF | lang | 29.12.2026 21:31 | TRX/CHF: Signal 'raus', bleibe in Cash |
+| ZEC/CHF | lang | 29.12.2026 21:31 | Kein Signal |
+| HYPE/CHF | lang | 29.12.2026 21:31 | HYPE/CHF: Position offen, Signal bestätigt |
+| BTC/CHF | mittel | 29.12.2026 21:31 | BTC/CHF: Signal 'raus', bleibe in Cash |
+| ETH/CHF | mittel | 29.12.2026 21:31 | ETH/CHF: Signal 'raus', bleibe in Cash |
+| BNB/CHF | mittel | 29.12.2026 21:31 | Kein Signal |
+| XRP/CHF | mittel | 29.12.2026 21:31 | XRP/CHF: Signal 'raus', bleibe in Cash |
+| SOL/CHF | mittel | 29.12.2026 21:31 | SOL/CHF: Signal 'raus', bleibe in Cash |
+| TRX/CHF | mittel | 29.12.2026 21:31 | Kein Signal |
+| ZEC/CHF | mittel | 29.12.2026 21:31 | Kein Signal |
+| HYPE/CHF | mittel | 29.12.2026 21:31 | HYPE/CHF: Position gehört zum Horizont «lang» |
+| BTC/CHF | kurz | 29.12.2026 21:31 | BTC/CHF: Signal 'raus', bleibe in Cash · KI: Keine simulierten Ausführungen: Filter, Kapital und Mindestorder prüfen |
+| ETH/CHF | kurz | 29.12.2026 21:31 | ETH/CHF: Signal 'raus', bleibe in Cash · KI: Keine simulierten Ausführungen: Filter, Kapital und Mindestorder prüfen |
+| BNB/CHF | kurz | 29.12.2026 21:31 | BNB/CHF: Signal 'raus', bleibe in Cash · KI: Keine simulierten Ausführungen: Filter, Kapital und Mindestorder prüfen |
+| XRP/CHF | kurz | 29.12.2026 21:31 | XRP/CHF: Signal 'raus', bleibe in Cash · KI: Keine simulierten Ausführungen: Filter, Kapital und Mindestorder prüfen |
+| SOL/CHF | kurz | 29.12.2026 21:31 | SOL/CHF: Signal 'raus', bleibe in Cash · KI: Keine simulierten Ausführungen: Filter, Kapital und Mindestorder prüfen |
+| TRX/CHF | kurz | 29.12.2026 21:31 | TRX/CHF: Signal 'raus', bleibe in Cash · KI: Keine simulierten Ausführungen: Filter, Kapital und Mindestorder prüfen |
+| ZEC/CHF | kurz | 29.12.2026 21:31 | ZEC/CHF: Signal 'raus', bleibe in Cash · KI: Keine simulierten Ausführungen: Filter, Kapital und Mindestorder prüfen |
+| HYPE/CHF | kurz | 29.12.2026 21:31 | HYPE/CHF: Position gehört zum Horizont «lang» · KI: Keine simulierten Ausführungen: Filter, Kapital und Mindestorder prüfen |
 
 **Letzte abgeschlossene Trades**
 
@@ -205,7 +205,7 @@ _Risikofreudig mit Hebel 3×: 200-Tage-Linie (lang) und Trendfolge (4h), nur in 
 
 | Coin | Gekauft am | Einstiegskurs | Kurs jetzt | Menge | Einsatz | Wert jetzt | Gewinn / Verlust | Stop-Loss |
 |---|---|---|---|---|---|---|---|---|
-| **HYPE** long (lang) | 25.12.2026 01:04 | 60.68 | 56.06 | 0.182631 | 11.08 CHF | 10.24 CHF | 🔴 -0.84 CHF (-7.61 %) | 37.67 (-33 %) |
+| **HYPE** long (lang) | 25.12.2026 01:04 | 60.68 | 56.06 | 0.182631 | 11.08 CHF | 10.24 CHF | 🔴 -0.85 CHF (-7.63 %) | 37.67 (-33 %) |
 
 **Signale jetzt**
 
