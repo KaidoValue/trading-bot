@@ -1,6 +1,6 @@
 # 📈 Trading-Bot: Übersicht (Demo mit Spielgeld)
 
-Stand: **01.01.2027 00:35** Schweizer Zeit · wird jede Stunde automatisch aktualisiert
+Stand: **01.01.2027 01:06** Schweizer Zeit · wird jede Stunde automatisch aktualisiert
 
 > 🖥️ **[Zur Trading-Oberfläche](https://kaidovalue.github.io/trading-bot/)** (übersichtlich, mit Live-Chart)
 
@@ -14,21 +14,21 @@ Stand: **01.01.2027 00:35** Schweizer Zeit · wird jede Stunde automatisch aktua
 | | **1️⃣ Langfrist-Bot (Hauptbot)** | **2️⃣ KI-Bot (lernend, kurz bis lang)** | **3️⃣ Risiko-Bot (aggressiv, Hebel 3×)** |
 |---|---|---|---|
 | Startkapital | 100.00 CHF | 100.00 CHF | 100.00 CHF |
-| **Kapital jetzt** | **94.22 CHF** | **100.00 CHF** | **83.06 CHF** |
-| Gewinn / Verlust | 🔴 -5.78 CHF (-5.78 %) | ⚪ +0.00 CHF (+0.00 %) | 🔴 -16.94 CHF (-16.94 %) |
-| Im Einsatz (investiert) | 0.00 CHF (0 %) | 0.00 CHF (0 %) | 0.00 CHF (0 %) |
-| Cash (nicht investiert) | 94.22 CHF | 100.00 CHF | 83.06 CHF |
-| Offene Positionen | 0 | 0 | 0 |
+| **Kapital jetzt** | **94.13 CHF** | **100.00 CHF** | **82.96 CHF** |
+| Gewinn / Verlust | 🔴 -5.87 CHF (-5.87 %) | ⚪ +0.00 CHF (+0.00 %) | 🔴 -17.04 CHF (-17.04 %) |
+| Im Einsatz (investiert) | 10.09 CHF (11 %) | 0.00 CHF (0 %) | 11.86 CHF (14 %) |
+| Cash (nicht investiert) | 84.04 CHF | 100.00 CHF | 71.11 CHF |
+| Offene Positionen | 1 | 0 | 1 |
 | Abgeschlossene Trades | 3 | 0 | 7 |
-| Gebühren bisher | 0.61 CHF | 0.00 CHF | 2.18 CHF |
-| Gebührenstufe | Stufe 1: 0.80 % je Market-Order (30-Tage-Umsatz 19 CHF) | Stufe 1: 0.80 % je Market-Order (30-Tage-Umsatz 0 CHF) | Stufe 1: 0.80 % je Market-Order (30-Tage-Umsatz 21 CHF) |
+| Gebühren bisher | 0.69 CHF | 0.00 CHF | 2.27 CHF |
+| Gebührenstufe | Stufe 1: 0.80 % je Market-Order (30-Tage-Umsatz 30 CHF) | Stufe 1: 0.80 % je Market-Order (30-Tage-Umsatz 0 CHF) | Stufe 1: 0.80 % je Market-Order (30-Tage-Umsatz 33 CHF) |
 | Horizonte (Strategie, Kerzen) | lang: regime 1d · mittel: buch_triple_screen 4h · kurz: adaptive 1h | kurz: adaptive_memory 1h · mittel: adaptive_memory 4h · lang: adaptive_memory 1d | mittel: trend 4h · lang: regime 1d |
 | Kapitalanteil je Horizont | lang 28 % · mittel 36 % · kurz 36 % | kurz 20 % · mittel 30 % · lang 50 % | mittel 95 % · lang 5 % |
 | Short erlaubt | nein | nein | nein |
 | Hebel | ohne | ohne | 3× (Zinsen bisher 0.36 CHF) |
-| Hebel aktuell | – | – | 0.00× (erlaubt 3×) |
+| Hebel aktuell | – | – | 0.14× (erlaubt 3×) |
 | Buchhaltung | ✅ stimmt (Abweichung 0.00 CHF) | ✅ stimmt (Abweichung 0.00 CHF) | ✅ stimmt (Abweichung 0.00 CHF) |
-| Letzter Durchlauf | 01.01.2027 00:32 (vor 2 Min.) | 01.01.2027 00:33 (vor 1 Min.) | 01.01.2027 00:34 (vor 1 Min.) |
+| Letzter Durchlauf | 01.01.2027 01:02 (vor 3 Min.) | 01.01.2027 01:04 (vor 2 Min.) | 01.01.2027 01:05 (vor 1 Min.) |
 
 ## 4️⃣ Chef-Bot (verteilt auf die drei Stile)
 
@@ -37,8 +37,8 @@ Er handelt nicht selbst, sondern legt sein eigenes Kapital anteilig in die Stile
 | | |
 |---|---|
 | Startkapital | 100.00 CHF |
-| **Kapital jetzt** | **93.61 CHF** |
-| Gewinn / Verlust | 🔴 -6.39 CHF (-6.39 %) |
+| **Kapital jetzt** | **93.57 CHF** |
+| Gewinn / Verlust | 🔴 -6.43 CHF (-6.43 %) |
 | **Aktuelle Verteilung** | Langfrist 27 % · KI 30 % · Risiko 18 % · Cash 25 % |
 | Marktphase (BTC, Tageskerzen) | Abwärtstrend, wild |
 | Letzte Begründung | Marktphase «Abwärtstrend, wild», Einschätzung: Langfrist -1.1 %, KI +0.0 %, Risiko -3.9 % |
@@ -52,64 +52,68 @@ Er handelt nicht selbst, sondern legt sein eigenes Kapital anteilig in die Stile
 
 | Coin | Kurs jetzt | 24 Std. | Live-Chart |
 |---|---|---|---|
-| **BTC** | 43'055.40 CHF | 🔴 -0.87 % | [öffnen](https://www.tradingview.com/chart/?symbol=KRAKEN:BTCCHF) |
+| **BTC** | 43'132.10 CHF | 🟢 +0.01 % | [öffnen](https://www.tradingview.com/chart/?symbol=KRAKEN:BTCCHF) |
 | **ETH** | 1'396.96 CHF | 🟢 +0.72 % | [öffnen](https://www.tradingview.com/chart/?symbol=KRAKEN:ETHCHF) |
-| **BNB** | 404.14 CHF | 🔴 -0.39 % | [öffnen](https://www.tradingview.com/chart/?symbol=KRAKEN:BNBUSD) |
-| **XRP** | 0.65 CHF | 🔴 -2.50 % | [öffnen](https://www.tradingview.com/chart/?symbol=KRAKEN:XRPUSD) |
-| **SOL** | 52.15 CHF | 🔴 -1.23 % | [öffnen](https://www.tradingview.com/chart/?symbol=KRAKEN:SOLUSD) |
-| **TRX** | 0.25 CHF | 🔴 -0.16 % | [öffnen](https://www.tradingview.com/chart/?symbol=KRAKEN:TRXUSD) |
-| **ZEC** | 883.02 CHF | 🟢 +3.69 % | [öffnen](https://www.tradingview.com/chart/?symbol=KRAKEN:ZECUSD) |
-| **HYPE** | 61.31 CHF | 🟢 +5.91 % | [öffnen](https://www.tradingview.com/chart/?symbol=KRAKEN:HYPEUSD) |
+| **BNB** | 404.91 CHF | 🟢 +0.07 % | [öffnen](https://www.tradingview.com/chart/?symbol=KRAKEN:BNBUSD) |
+| **XRP** | 0.65 CHF | 🔴 -0.01 % | [öffnen](https://www.tradingview.com/chart/?symbol=KRAKEN:XRPUSD) |
+| **SOL** | 52.24 CHF | 🟢 +0.07 % | [öffnen](https://www.tradingview.com/chart/?symbol=KRAKEN:SOLUSD) |
+| **TRX** | 0.25 CHF | 🔴 -0.02 % | [öffnen](https://www.tradingview.com/chart/?symbol=KRAKEN:TRXUSD) |
+| **ZEC** | 886.71 CHF | 🟢 +0.34 % | [öffnen](https://www.tradingview.com/chart/?symbol=KRAKEN:ZECUSD) |
+| **HYPE** | 61.16 CHF | 🟢 +0.00 % | [öffnen](https://www.tradingview.com/chart/?symbol=KRAKEN:HYPEUSD) |
 
 ## 1️⃣ Langfrist-Bot (Hauptbot)
 
 _Schwerpunkt langfristig (200-Tage-Linie, Wochen bis Monate), handelt auch mittelfristig (4h) und kurzfristig (1h), nur in Trendrichtung. Bis 100 % investiert, je Coin bis 20 %. Simulation 2011-2022: +58 %/Jahr, 2023-2026: +40 %/Jahr._
 
-Keine offene Position, alles in Cash.
+**Offene Positionen**
+
+| Coin | Gekauft am | Einstiegskurs | Kurs jetzt | Menge | Einsatz | Wert jetzt | Gewinn / Verlust | Stop-Loss |
+|---|---|---|---|---|---|---|---|---|
+| **HYPE** long (lang) | 01.01.2027 01:01 | 61.21 | 61.16 | 0.164914 | 10.10 CHF | 10.09 CHF | 🔴 -0.01 CHF (-0.08 %) | 32.64 (-47 %) |
 
 **Signale jetzt**
 
 | Coin | lang (1d) | mittel (4h) | kurz (1h) |
 |---|---|---|---|
-| BTC | 🔴 raus / Cash | ⚪ neutral | 🔴 raus / Cash |
-| ETH | 🔴 raus / Cash | ⚪ neutral | 🔴 raus / Cash |
+| BTC | 🔴 raus / Cash | 🟢 investiert sein | 🔴 raus / Cash |
+| ETH | 🔴 raus / Cash | 🟢 investiert sein | 🔴 raus / Cash |
 | BNB | 🔴 raus / Cash | ⚪ neutral | 🔴 raus / Cash |
 | XRP | 🔴 raus / Cash | 🔴 raus / Cash | 🔴 raus / Cash |
-| SOL | 🔴 raus / Cash | ⚪ neutral | 🔴 raus / Cash |
+| SOL | 🔴 raus / Cash | 🟢 investiert sein | 🔴 raus / Cash |
 | TRX | 🔴 raus / Cash | ⚪ neutral | 🔴 raus / Cash |
-| ZEC | 🟢 investiert sein | ⚪ neutral | 🔴 raus / Cash |
-| HYPE | ⚪ neutral | ⚪ neutral | 🔴 raus / Cash |
+| ZEC | 🟢 investiert sein | 🟢 investiert sein | 🔴 raus / Cash |
+| HYPE | 🟢 investiert sein | ⚪ neutral | 🔴 raus / Cash |
 
-**Letzte Entscheidung:** [lang] BTC/CHF: Signal 'raus', bleibe in Cash · [lang] ETH/CHF: Signal 'raus', bleibe in Cash · [lang] BNB/CHF: Signal 'raus', bleibe in Cash · [lang] XRP/CHF: Signal 'raus', bleibe in Cash · [lang] SOL/CHF: Signal 'raus', bleibe in Cash · [lang] TRX/CHF: Signal 'raus', bleibe in Cash · [lang] ZEC/CHF: kein Einstieg (Order kleiner als Mindestgrösse) · [lang] HYPE/CHF: kein Signal · [mittel] BTC/CHF: kein Signal · [mittel] ETH/CHF: kein Signal · [mittel] BNB/CHF: kein Signal · [mittel] XRP/CHF: Signal 'raus', bleibe in Cash · [mittel] SOL/CHF: kein Signal · [mittel] TRX/CHF: kein Signal · [mittel] ZEC/CHF: kein Signal · [mittel] HYPE/CHF: kein Signal · [kurz] BTC/CHF: Signal 'raus', bleibe in Cash · [kurz] ETH/CHF: Signal 'raus', bleibe in Cash · [kurz] BNB/CHF: Signal 'raus', bleibe in Cash · [kurz] XRP/CHF: Signal 'raus', bleibe in Cash · [kurz] SOL/CHF: Signal 'raus', bleibe in Cash · [kurz] TRX/CHF: Signal 'raus', bleibe in Cash · [kurz] ZEC/CHF: Signal 'raus', bleibe in Cash · [kurz] HYPE/CHF: Signal 'raus', bleibe in Cash
+**Letzte Entscheidung:** [lang] BTC/CHF: Signal 'raus', bleibe in Cash · [lang] ETH/CHF: Signal 'raus', bleibe in Cash · [lang] BNB/CHF: Signal 'raus', bleibe in Cash · [lang] XRP/CHF: Signal 'raus', bleibe in Cash · [lang] SOL/CHF: Signal 'raus', bleibe in Cash · [lang] TRX/CHF: Signal 'raus', bleibe in Cash · [lang] ZEC/CHF: kein Einstieg (Order kleiner als Mindestgrösse) · [lang] HYPE/CHF: gekauft 0.164914 @ 61.21 · [mittel] BTC/CHF: kein Einstieg gegen den langfristigen Trend (200-Tage-Linie) · [mittel] ETH/CHF: kein Einstieg gegen den langfristigen Trend (200-Tage-Linie) · [mittel] BNB/CHF: kein Signal · [mittel] XRP/CHF: Signal 'raus', bleibe in Cash · [mittel] SOL/CHF: kein Einstieg gegen den langfristigen Trend (200-Tage-Linie) · [mittel] TRX/CHF: kein Signal · [mittel] ZEC/CHF: kein Einstieg (Kursziel 3.00%, erforderlich 8.50% inkl. Gebührenpuffer) · [mittel] HYPE/CHF: kein Signal · [kurz] BTC/CHF: Signal 'raus', bleibe in Cash · [kurz] ETH/CHF: Signal 'raus', bleibe in Cash · [kurz] BNB/CHF: Signal 'raus', bleibe in Cash · [kurz] XRP/CHF: Signal 'raus', bleibe in Cash · [kurz] SOL/CHF: Signal 'raus', bleibe in Cash · [kurz] TRX/CHF: Signal 'raus', bleibe in Cash · [kurz] ZEC/CHF: Signal 'raus', bleibe in Cash · [kurz] HYPE/CHF: Position gehört zum Horizont «lang»
 
 **Gespeicherte Entscheidungen je Coin und Horizont**
 
 | Coin | Horizont | Geprüft (CH) | Begründung |
 |---|---|---|---|
-| BTC/CHF | lang | 01.01.2027 00:31 | BTC/CHF: Signal 'raus', bleibe in Cash |
-| ETH/CHF | lang | 01.01.2027 00:31 | ETH/CHF: Signal 'raus', bleibe in Cash |
-| BNB/CHF | lang | 01.01.2027 00:31 | BNB/CHF: Signal 'raus', bleibe in Cash |
-| XRP/CHF | lang | 01.01.2027 00:31 | XRP/CHF: Signal 'raus', bleibe in Cash |
-| SOL/CHF | lang | 01.01.2027 00:31 | SOL/CHF: Signal 'raus', bleibe in Cash |
-| TRX/CHF | lang | 01.01.2027 00:31 | TRX/CHF: Signal 'raus', bleibe in Cash |
-| ZEC/CHF | lang | 01.01.2027 00:31 | ZEC/CHF: kein Einstieg (Order kleiner als Mindestgrösse) |
-| HYPE/CHF | lang | 01.01.2027 00:31 | Kein Signal |
-| BTC/CHF | mittel | 01.01.2027 00:31 | Kein Signal |
-| ETH/CHF | mittel | 01.01.2027 00:31 | Kein Signal |
-| BNB/CHF | mittel | 01.01.2027 00:31 | Kein Signal |
-| XRP/CHF | mittel | 01.01.2027 00:31 | XRP/CHF: Signal 'raus', bleibe in Cash |
-| SOL/CHF | mittel | 01.01.2027 00:31 | Kein Signal |
-| TRX/CHF | mittel | 01.01.2027 00:31 | Kein Signal |
-| ZEC/CHF | mittel | 01.01.2027 00:31 | Kein Signal |
-| HYPE/CHF | mittel | 01.01.2027 00:31 | Kein Signal |
-| BTC/CHF | kurz | 01.01.2027 00:31 | BTC/CHF: Signal 'raus', bleibe in Cash · KI: Keine simulierten Ausführungen: Filter, Kapital und Mindestorder prüfen |
-| ETH/CHF | kurz | 01.01.2027 00:31 | ETH/CHF: Signal 'raus', bleibe in Cash · KI: Keine simulierten Ausführungen: Filter, Kapital und Mindestorder prüfen |
-| BNB/CHF | kurz | 01.01.2027 00:31 | BNB/CHF: Signal 'raus', bleibe in Cash · KI: Keine simulierten Ausführungen: Filter, Kapital und Mindestorder prüfen |
-| XRP/CHF | kurz | 01.01.2027 00:31 | XRP/CHF: Signal 'raus', bleibe in Cash · KI: Keine simulierten Ausführungen: Filter, Kapital und Mindestorder prüfen |
-| SOL/CHF | kurz | 01.01.2027 00:31 | SOL/CHF: Signal 'raus', bleibe in Cash · KI: Keine simulierten Ausführungen: Filter, Kapital und Mindestorder prüfen |
-| TRX/CHF | kurz | 01.01.2027 00:31 | TRX/CHF: Signal 'raus', bleibe in Cash · KI: Keine simulierten Ausführungen: Filter, Kapital und Mindestorder prüfen |
-| ZEC/CHF | kurz | 01.01.2027 00:31 | ZEC/CHF: Signal 'raus', bleibe in Cash · KI: Keine simulierten Ausführungen: Filter, Kapital und Mindestorder prüfen |
-| HYPE/CHF | kurz | 01.01.2027 00:31 | HYPE/CHF: Signal 'raus', bleibe in Cash · KI: Keine simulierten Ausführungen: Filter, Kapital und Mindestorder prüfen |
+| BTC/CHF | lang | 01.01.2027 01:01 | BTC/CHF: Signal 'raus', bleibe in Cash |
+| ETH/CHF | lang | 01.01.2027 01:01 | ETH/CHF: Signal 'raus', bleibe in Cash |
+| BNB/CHF | lang | 01.01.2027 01:01 | BNB/CHF: Signal 'raus', bleibe in Cash |
+| XRP/CHF | lang | 01.01.2027 01:01 | XRP/CHF: Signal 'raus', bleibe in Cash |
+| SOL/CHF | lang | 01.01.2027 01:01 | SOL/CHF: Signal 'raus', bleibe in Cash |
+| TRX/CHF | lang | 01.01.2027 01:01 | TRX/CHF: Signal 'raus', bleibe in Cash |
+| ZEC/CHF | lang | 01.01.2027 01:01 | ZEC/CHF: kein Einstieg (Order kleiner als Mindestgrösse) |
+| HYPE/CHF | lang | 01.01.2027 01:01 | HYPE/CHF: gekauft 0.164914 @ 61.21 |
+| BTC/CHF | mittel | 01.01.2027 01:01 | BTC/CHF: kein Einstieg gegen den langfristigen Trend (200-Tage-Linie) |
+| ETH/CHF | mittel | 01.01.2027 01:01 | ETH/CHF: kein Einstieg gegen den langfristigen Trend (200-Tage-Linie) |
+| BNB/CHF | mittel | 01.01.2027 01:01 | Kein Signal |
+| XRP/CHF | mittel | 01.01.2027 01:01 | XRP/CHF: Signal 'raus', bleibe in Cash |
+| SOL/CHF | mittel | 01.01.2027 01:01 | SOL/CHF: kein Einstieg gegen den langfristigen Trend (200-Tage-Linie) |
+| TRX/CHF | mittel | 01.01.2027 01:01 | Kein Signal |
+| ZEC/CHF | mittel | 01.01.2027 01:01 | ZEC/CHF: kein Einstieg (Kursziel 3.00%, erforderlich 8.50% inkl. Gebührenpuffer) |
+| HYPE/CHF | mittel | 01.01.2027 01:01 | Kein Signal |
+| BTC/CHF | kurz | 01.01.2027 01:01 | BTC/CHF: Signal 'raus', bleibe in Cash · KI: Keine simulierten Ausführungen: Filter, Kapital und Mindestorder prüfen |
+| ETH/CHF | kurz | 01.01.2027 01:01 | ETH/CHF: Signal 'raus', bleibe in Cash · KI: Keine simulierten Ausführungen: Filter, Kapital und Mindestorder prüfen |
+| BNB/CHF | kurz | 01.01.2027 01:01 | BNB/CHF: Signal 'raus', bleibe in Cash · KI: Keine simulierten Ausführungen: Filter, Kapital und Mindestorder prüfen |
+| XRP/CHF | kurz | 01.01.2027 01:01 | XRP/CHF: Signal 'raus', bleibe in Cash · KI: Keine simulierten Ausführungen: Filter, Kapital und Mindestorder prüfen |
+| SOL/CHF | kurz | 01.01.2027 01:01 | SOL/CHF: Signal 'raus', bleibe in Cash · KI: Keine simulierten Ausführungen: Filter, Kapital und Mindestorder prüfen |
+| TRX/CHF | kurz | 01.01.2027 01:01 | TRX/CHF: Signal 'raus', bleibe in Cash · KI: Keine simulierten Ausführungen: Filter, Kapital und Mindestorder prüfen |
+| ZEC/CHF | kurz | 01.01.2027 01:01 | ZEC/CHF: Signal 'raus', bleibe in Cash · KI: Keine simulierten Ausführungen: Filter, Kapital und Mindestorder prüfen |
+| HYPE/CHF | kurz | 01.01.2027 01:01 | HYPE/CHF: Position gehört zum Horizont «lang» · KI: Keine simulierten Ausführungen: Filter, Kapital und Mindestorder prüfen |
 
 **Letzte abgeschlossene Trades**
 
@@ -135,54 +139,54 @@ Keine offene Position, alles in Cash.
 | XRP | 🔴 raus / Cash | 🔴 raus / Cash | 🟢 investiert sein |
 | SOL | 🔴 raus / Cash | 🔴 raus / Cash | 🔴 raus / Cash |
 | TRX | 🔴 raus / Cash | 🔴 raus / Cash | 🔴 raus / Cash |
-| ZEC | 🔴 raus / Cash | 🔴 raus / Cash | ⚪ neutral |
+| ZEC | 🔴 raus / Cash | 🔴 raus / Cash | 🟢 investiert sein |
 | HYPE | 🔴 raus / Cash | 🔴 raus / Cash | ⚪ neutral |
 
-**🧠 KI-Gedächtnis:** 10'800 Kerzen Erfahrung (zeitlich gewichtete Kerzen; ältere Erfahrung zählt weniger)
+**🧠 KI-Gedächtnis:** 10'804 Kerzen Erfahrung (zeitlich gewichtete Kerzen; ältere Erfahrung zählt weniger)
 
 | Coin | Marktphase jetzt | Hier vertraut die KI am meisten |
 |---|---|---|
 | BTC | Aufwärtstrend, wild | trend (+0.000 %/Kerze), mean_reversion (+0.000 %/Kerze), breakout (+0.000 %/Kerze) |
 | ETH | Aufwärtstrend, wild | trend (+0.000 %/Kerze), mean_reversion (+0.000 %/Kerze), breakout (+0.000 %/Kerze) |
-| BNB | Aufwärtstrend, wild | trend (+0.000 %/Kerze), mean_reversion (+0.000 %/Kerze), breakout (+0.000 %/Kerze) |
+| BNB | Seitwärts, wild | trend (+0.000 %/Kerze), mean_reversion (+0.000 %/Kerze), breakout (+0.000 %/Kerze) |
 | XRP | Abwärtstrend, wild | trend (+0.000 %/Kerze), mean_reversion (+0.000 %/Kerze), breakout (+0.000 %/Kerze) |
-| SOL | Aufwärtstrend, wild | trend (+0.000 %/Kerze), mean_reversion (+0.000 %/Kerze), breakout (+0.000 %/Kerze) |
+| SOL | Seitwärts, wild | trend (+0.000 %/Kerze), mean_reversion (+0.000 %/Kerze), breakout (+0.000 %/Kerze) |
 | TRX | Seitwärts, ruhig | trend (+0.000 %/Kerze), mean_reversion (+0.000 %/Kerze), breakout (+0.000 %/Kerze) |
 | ZEC | Aufwärtstrend, wild | trend (+0.000 %/Kerze), mean_reversion (+0.000 %/Kerze), breakout (+0.000 %/Kerze) |
 | HYPE | Aufwärtstrend, wild | trend (+0.000 %/Kerze), mean_reversion (+0.000 %/Kerze), breakout (+0.000 %/Kerze) |
 
 **🧪 Selbst erfundene Strategien im Einsatz:** 0 (noch keine hat die Prüfung bestanden), Details in [lernen/LABOR.md](lernen/LABOR.md)
 
-**Letzte Entscheidung:** [kurz] BTC/CHF: Signal 'raus', bleibe in Cash · [kurz] ETH/CHF: Signal 'raus', bleibe in Cash · [kurz] BNB/CHF: Signal 'raus', bleibe in Cash · [kurz] XRP/CHF: Signal 'raus', bleibe in Cash · [kurz] SOL/CHF: Signal 'raus', bleibe in Cash · [kurz] TRX/CHF: Signal 'raus', bleibe in Cash · [kurz] ZEC/CHF: Signal 'raus', bleibe in Cash · [kurz] HYPE/CHF: Signal 'raus', bleibe in Cash
+**Letzte Entscheidung:** [kurz] BTC/CHF: Signal 'raus', bleibe in Cash · [kurz] ETH/CHF: Signal 'raus', bleibe in Cash · [kurz] BNB/CHF: Signal 'raus', bleibe in Cash · [kurz] XRP/CHF: Signal 'raus', bleibe in Cash · [kurz] SOL/CHF: Signal 'raus', bleibe in Cash · [kurz] TRX/CHF: Signal 'raus', bleibe in Cash · [kurz] ZEC/CHF: Signal 'raus', bleibe in Cash · [kurz] HYPE/CHF: Signal 'raus', bleibe in Cash · [mittel] BTC/CHF: Signal 'raus', bleibe in Cash · [mittel] ETH/CHF: Signal 'raus', bleibe in Cash · [mittel] BNB/CHF: Signal 'raus', bleibe in Cash · [mittel] XRP/CHF: Signal 'raus', bleibe in Cash · [mittel] SOL/CHF: Signal 'raus', bleibe in Cash · [mittel] TRX/CHF: Signal 'raus', bleibe in Cash · [mittel] ZEC/CHF: Signal 'raus', bleibe in Cash · [mittel] HYPE/CHF: Signal 'raus', bleibe in Cash · [lang] BTC/CHF: Signal 'raus', bleibe in Cash · [lang] ETH/CHF: Signal 'raus', bleibe in Cash · [lang] BNB/CHF: kein Signal · [lang] XRP/CHF: kein Einstieg gegen den langfristigen Trend (200-Tage-Linie) · [lang] SOL/CHF: Signal 'raus', bleibe in Cash · [lang] TRX/CHF: Signal 'raus', bleibe in Cash · [lang] ZEC/CHF: kein Einstieg (Order kleiner als Mindestgrösse) · [lang] HYPE/CHF: kein Signal
 
 **Gespeicherte Entscheidungen je Coin und Horizont**
 
 | Coin | Horizont | Geprüft (CH) | Begründung |
 |---|---|---|---|
-| BTC/CHF | kurz | 01.01.2027 00:02 | BTC/CHF: Signal 'raus', bleibe in Cash · KI: Keine simulierten Ausführungen: Filter, Kapital und Mindestorder prüfen |
-| ETH/CHF | kurz | 01.01.2027 00:02 | ETH/CHF: Signal 'raus', bleibe in Cash · KI: Keine simulierten Ausführungen: Filter, Kapital und Mindestorder prüfen |
-| BNB/CHF | kurz | 01.01.2027 00:02 | BNB/CHF: Signal 'raus', bleibe in Cash · KI: Keine simulierten Ausführungen: Filter, Kapital und Mindestorder prüfen |
-| XRP/CHF | kurz | 01.01.2027 00:02 | XRP/CHF: Signal 'raus', bleibe in Cash · KI: Keine simulierten Ausführungen: Filter, Kapital und Mindestorder prüfen |
-| SOL/CHF | kurz | 01.01.2027 00:02 | SOL/CHF: Signal 'raus', bleibe in Cash · KI: Keine simulierten Ausführungen: Filter, Kapital und Mindestorder prüfen |
-| TRX/CHF | kurz | 01.01.2027 00:02 | TRX/CHF: Signal 'raus', bleibe in Cash · KI: Keine simulierten Ausführungen: Filter, Kapital und Mindestorder prüfen |
-| ZEC/CHF | kurz | 01.01.2027 00:02 | ZEC/CHF: Signal 'raus', bleibe in Cash · KI: Keine simulierten Ausführungen: Filter, Kapital und Mindestorder prüfen |
-| HYPE/CHF | kurz | 01.01.2027 00:02 | HYPE/CHF: Signal 'raus', bleibe in Cash · KI: Keine simulierten Ausführungen: Filter, Kapital und Mindestorder prüfen |
-| BTC/CHF | mittel | 31.12.2026 21:02 | BTC/CHF: Signal 'raus', bleibe in Cash · KI: Keine simulierten Ausführungen: Filter, Kapital und Mindestorder prüfen |
-| ETH/CHF | mittel | 31.12.2026 21:02 | ETH/CHF: Signal 'raus', bleibe in Cash · KI: Keine simulierten Ausführungen: Filter, Kapital und Mindestorder prüfen |
-| BNB/CHF | mittel | 31.12.2026 21:02 | BNB/CHF: Signal 'raus', bleibe in Cash · KI: Keine simulierten Ausführungen: Filter, Kapital und Mindestorder prüfen |
-| XRP/CHF | mittel | 31.12.2026 21:02 | XRP/CHF: Signal 'raus', bleibe in Cash · KI: Keine simulierten Ausführungen: Filter, Kapital und Mindestorder prüfen |
-| SOL/CHF | mittel | 31.12.2026 21:02 | SOL/CHF: Signal 'raus', bleibe in Cash · KI: Keine simulierten Ausführungen: Filter, Kapital und Mindestorder prüfen |
-| TRX/CHF | mittel | 31.12.2026 21:02 | TRX/CHF: Signal 'raus', bleibe in Cash · KI: Keine simulierten Ausführungen: Filter, Kapital und Mindestorder prüfen |
-| ZEC/CHF | mittel | 31.12.2026 21:02 | ZEC/CHF: Signal 'raus', bleibe in Cash · KI: Keine simulierten Ausführungen: Filter, Kapital und Mindestorder prüfen |
-| HYPE/CHF | mittel | 31.12.2026 21:02 | HYPE/CHF: Signal 'raus', bleibe in Cash · KI: Keine simulierten Ausführungen: Filter, Kapital und Mindestorder prüfen |
-| BTC/CHF | lang | 31.12.2026 01:02 | BTC/CHF: Signal 'raus', bleibe in Cash · KI: 6/9 Strategien positiv gewichtet |
-| ETH/CHF | lang | 31.12.2026 01:02 | ETH/CHF: Signal 'raus', bleibe in Cash · KI: 2/9 Strategien positiv gewichtet |
-| BNB/CHF | lang | 31.12.2026 01:02 | Kein Signal · KI: 4/9 Strategien positiv gewichtet |
-| XRP/CHF | lang | 31.12.2026 01:02 | XRP/CHF: kein Einstieg gegen den langfristigen Trend (200-Tage-Linie) · KI: 3/9 Strategien positiv gewichtet |
-| SOL/CHF | lang | 31.12.2026 01:02 | SOL/CHF: Signal 'raus', bleibe in Cash · KI: 5/9 Strategien positiv gewichtet |
-| TRX/CHF | lang | 31.12.2026 01:02 | TRX/CHF: Signal 'raus', bleibe in Cash · KI: 3/9 Strategien positiv gewichtet |
-| ZEC/CHF | lang | 31.12.2026 01:02 | Kein Signal · KI: 6/9 Strategien positiv gewichtet |
-| HYPE/CHF | lang | 31.12.2026 01:02 | Kein Signal · KI: 5/9 Strategien positiv gewichtet |
+| BTC/CHF | kurz | 01.01.2027 01:03 | BTC/CHF: Signal 'raus', bleibe in Cash · KI: Keine simulierten Ausführungen: Filter, Kapital und Mindestorder prüfen |
+| ETH/CHF | kurz | 01.01.2027 01:03 | ETH/CHF: Signal 'raus', bleibe in Cash · KI: Keine simulierten Ausführungen: Filter, Kapital und Mindestorder prüfen |
+| BNB/CHF | kurz | 01.01.2027 01:03 | BNB/CHF: Signal 'raus', bleibe in Cash · KI: Keine simulierten Ausführungen: Filter, Kapital und Mindestorder prüfen |
+| XRP/CHF | kurz | 01.01.2027 01:03 | XRP/CHF: Signal 'raus', bleibe in Cash · KI: Keine simulierten Ausführungen: Filter, Kapital und Mindestorder prüfen |
+| SOL/CHF | kurz | 01.01.2027 01:03 | SOL/CHF: Signal 'raus', bleibe in Cash · KI: Keine simulierten Ausführungen: Filter, Kapital und Mindestorder prüfen |
+| TRX/CHF | kurz | 01.01.2027 01:03 | TRX/CHF: Signal 'raus', bleibe in Cash · KI: Keine simulierten Ausführungen: Filter, Kapital und Mindestorder prüfen |
+| ZEC/CHF | kurz | 01.01.2027 01:03 | ZEC/CHF: Signal 'raus', bleibe in Cash · KI: Keine simulierten Ausführungen: Filter, Kapital und Mindestorder prüfen |
+| HYPE/CHF | kurz | 01.01.2027 01:03 | HYPE/CHF: Signal 'raus', bleibe in Cash · KI: Keine simulierten Ausführungen: Filter, Kapital und Mindestorder prüfen |
+| BTC/CHF | mittel | 01.01.2027 01:03 | BTC/CHF: Signal 'raus', bleibe in Cash · KI: Keine simulierten Ausführungen: Filter, Kapital und Mindestorder prüfen |
+| ETH/CHF | mittel | 01.01.2027 01:03 | ETH/CHF: Signal 'raus', bleibe in Cash · KI: Keine simulierten Ausführungen: Filter, Kapital und Mindestorder prüfen |
+| BNB/CHF | mittel | 01.01.2027 01:03 | BNB/CHF: Signal 'raus', bleibe in Cash · KI: Keine simulierten Ausführungen: Filter, Kapital und Mindestorder prüfen |
+| XRP/CHF | mittel | 01.01.2027 01:03 | XRP/CHF: Signal 'raus', bleibe in Cash · KI: Keine simulierten Ausführungen: Filter, Kapital und Mindestorder prüfen |
+| SOL/CHF | mittel | 01.01.2027 01:03 | SOL/CHF: Signal 'raus', bleibe in Cash · KI: Keine simulierten Ausführungen: Filter, Kapital und Mindestorder prüfen |
+| TRX/CHF | mittel | 01.01.2027 01:03 | TRX/CHF: Signal 'raus', bleibe in Cash · KI: Keine simulierten Ausführungen: Filter, Kapital und Mindestorder prüfen |
+| ZEC/CHF | mittel | 01.01.2027 01:03 | ZEC/CHF: Signal 'raus', bleibe in Cash · KI: Keine simulierten Ausführungen: Filter, Kapital und Mindestorder prüfen |
+| HYPE/CHF | mittel | 01.01.2027 01:03 | HYPE/CHF: Signal 'raus', bleibe in Cash · KI: Keine simulierten Ausführungen: Filter, Kapital und Mindestorder prüfen |
+| BTC/CHF | lang | 01.01.2027 01:03 | BTC/CHF: Signal 'raus', bleibe in Cash · KI: 6/9 Strategien positiv gewichtet |
+| ETH/CHF | lang | 01.01.2027 01:03 | ETH/CHF: Signal 'raus', bleibe in Cash · KI: 2/9 Strategien positiv gewichtet |
+| BNB/CHF | lang | 01.01.2027 01:03 | Kein Signal · KI: 4/9 Strategien positiv gewichtet |
+| XRP/CHF | lang | 01.01.2027 01:03 | XRP/CHF: kein Einstieg gegen den langfristigen Trend (200-Tage-Linie) · KI: 3/9 Strategien positiv gewichtet |
+| SOL/CHF | lang | 01.01.2027 01:03 | SOL/CHF: Signal 'raus', bleibe in Cash · KI: 5/9 Strategien positiv gewichtet |
+| TRX/CHF | lang | 01.01.2027 01:03 | TRX/CHF: Signal 'raus', bleibe in Cash · KI: 3/9 Strategien positiv gewichtet |
+| ZEC/CHF | lang | 01.01.2027 01:03 | ZEC/CHF: kein Einstieg (Order kleiner als Mindestgrösse) · KI: 3/9 Strategien positiv gewichtet |
+| HYPE/CHF | lang | 01.01.2027 01:03 | Kein Signal · KI: 5/9 Strategien positiv gewichtet |
 
 **KI-Forschung: getrennte Vorwärtstests mit Kosten**
 
@@ -198,7 +202,11 @@ Die Werte betreffen isolierte Testpositionen, keine erzielte Portfoliorendite.
 
 _Risikofreudig mit Hebel 3×: 200-Tage-Linie (lang) und Trendfolge (4h), nur in Trendrichtung; Daytrading (30-Min.-Ausbrüche) seit 29.10. pausiert, weil es 64 % verlor. Simulation 2011-2022: +66 %/Jahr, 2023-2026: +59 %/Jahr, Rückgänge bis −62 %, 5 % Risiko pro Trade, Hebel 3× mit Zinsen und Zwangsschliessung wie an der Börse, ignoriert Nachrichten._
 
-Keine offene Position, alles in Cash.
+**Offene Positionen**
+
+| Coin | Gekauft am | Einstiegskurs | Kurs jetzt | Menge | Einsatz | Wert jetzt | Gewinn / Verlust | Stop-Loss |
+|---|---|---|---|---|---|---|---|---|
+| **HYPE** long (lang) | 01.01.2027 01:04 | 61.19 | 61.16 | 0.193859 | 11.86 CHF | 11.86 CHF | 🔴 -0.01 CHF (-0.04 %) | 39.78 (-35 %) |
 
 **Signale jetzt**
 
@@ -211,30 +219,30 @@ Keine offene Position, alles in Cash.
 | SOL | 🟢 investiert sein | 🔴 raus / Cash |
 | TRX | 🟢 investiert sein | 🔴 raus / Cash |
 | ZEC | 🟢 investiert sein | 🟢 investiert sein |
-| HYPE | 🟢 investiert sein | ⚪ neutral |
+| HYPE | 🟢 investiert sein | 🟢 investiert sein |
 
-**Letzte Entscheidung:** [mittel] BTC/CHF: kein Einstieg gegen den langfristigen Trend (200-Tage-Linie) · [mittel] ETH/CHF: kein Einstieg gegen den langfristigen Trend (200-Tage-Linie) · [mittel] BNB/CHF: kein Einstieg gegen den langfristigen Trend (200-Tage-Linie) · [mittel] XRP/CHF: Signal 'raus', bleibe in Cash · [mittel] SOL/CHF: kein Einstieg gegen den langfristigen Trend (200-Tage-Linie) · [mittel] TRX/CHF: kein Einstieg gegen den langfristigen Trend (200-Tage-Linie) · [mittel] ZEC/CHF: kein Einstieg (Kursziel 2.83%, erforderlich 8.50% inkl. Gebührenpuffer) · [mittel] HYPE/CHF: kein Einstieg gegen den langfristigen Trend (200-Tage-Linie)
+**Letzte Entscheidung:** [mittel] BTC/CHF: kein Einstieg gegen den langfristigen Trend (200-Tage-Linie) · [mittel] ETH/CHF: kein Einstieg gegen den langfristigen Trend (200-Tage-Linie) · [mittel] BNB/CHF: kein Einstieg gegen den langfristigen Trend (200-Tage-Linie) · [mittel] XRP/CHF: Signal 'raus', bleibe in Cash · [mittel] SOL/CHF: kein Einstieg gegen den langfristigen Trend (200-Tage-Linie) · [mittel] TRX/CHF: kein Einstieg gegen den langfristigen Trend (200-Tage-Linie) · [mittel] ZEC/CHF: kein Einstieg (Kursziel 2.99%, erforderlich 8.50% inkl. Gebührenpuffer) · [mittel] HYPE/CHF: kein Einstieg (Kursziel 1.85%, erforderlich 8.50% inkl. Gebührenpuffer) · [lang] BTC/CHF: Signal 'raus', bleibe in Cash · [lang] ETH/CHF: Signal 'raus', bleibe in Cash · [lang] BNB/CHF: Signal 'raus', bleibe in Cash · [lang] XRP/CHF: Signal 'raus', bleibe in Cash · [lang] SOL/CHF: Signal 'raus', bleibe in Cash · [lang] TRX/CHF: Signal 'raus', bleibe in Cash · [lang] ZEC/CHF: kein Einstieg (Order kleiner als Mindestgrösse) · [lang] HYPE/CHF: gekauft 0.193859 @ 61.19
 
 **Gespeicherte Entscheidungen je Coin und Horizont**
 
 | Coin | Horizont | Geprüft (CH) | Begründung |
 |---|---|---|---|
-| BTC/CHF | mittel | 31.12.2026 21:04 | BTC/CHF: kein Einstieg gegen den langfristigen Trend (200-Tage-Linie) |
-| ETH/CHF | mittel | 31.12.2026 21:04 | ETH/CHF: kein Einstieg gegen den langfristigen Trend (200-Tage-Linie) |
-| BNB/CHF | mittel | 31.12.2026 21:04 | BNB/CHF: kein Einstieg gegen den langfristigen Trend (200-Tage-Linie) |
-| XRP/CHF | mittel | 31.12.2026 21:04 | XRP/CHF: Signal 'raus', bleibe in Cash |
-| SOL/CHF | mittel | 31.12.2026 21:04 | SOL/CHF: kein Einstieg gegen den langfristigen Trend (200-Tage-Linie) |
-| TRX/CHF | mittel | 31.12.2026 21:04 | TRX/CHF: kein Einstieg gegen den langfristigen Trend (200-Tage-Linie) |
-| ZEC/CHF | mittel | 31.12.2026 21:04 | ZEC/CHF: kein Einstieg (Kursziel 2.83%, erforderlich 8.50% inkl. Gebührenpuffer) |
-| HYPE/CHF | mittel | 31.12.2026 21:04 | HYPE/CHF: kein Einstieg gegen den langfristigen Trend (200-Tage-Linie) |
-| BTC/CHF | lang | 31.12.2026 01:04 | BTC/CHF: Signal 'raus', bleibe in Cash |
-| ETH/CHF | lang | 31.12.2026 01:04 | ETH/CHF: Signal 'raus', bleibe in Cash |
-| BNB/CHF | lang | 31.12.2026 01:04 | BNB/CHF: Signal 'raus', bleibe in Cash |
-| XRP/CHF | lang | 31.12.2026 01:04 | XRP/CHF: Signal 'raus', bleibe in Cash |
-| SOL/CHF | lang | 31.12.2026 01:04 | SOL/CHF: Signal 'raus', bleibe in Cash |
-| TRX/CHF | lang | 31.12.2026 01:04 | TRX/CHF: Signal 'raus', bleibe in Cash |
-| ZEC/CHF | lang | 31.12.2026 01:04 | ZEC/CHF: kein Einstieg (Order kleiner als Mindestgrösse) |
-| HYPE/CHF | lang | 31.12.2026 01:04 | Kein Signal |
+| BTC/CHF | mittel | 01.01.2027 01:04 | BTC/CHF: kein Einstieg gegen den langfristigen Trend (200-Tage-Linie) |
+| ETH/CHF | mittel | 01.01.2027 01:04 | ETH/CHF: kein Einstieg gegen den langfristigen Trend (200-Tage-Linie) |
+| BNB/CHF | mittel | 01.01.2027 01:04 | BNB/CHF: kein Einstieg gegen den langfristigen Trend (200-Tage-Linie) |
+| XRP/CHF | mittel | 01.01.2027 01:04 | XRP/CHF: Signal 'raus', bleibe in Cash |
+| SOL/CHF | mittel | 01.01.2027 01:04 | SOL/CHF: kein Einstieg gegen den langfristigen Trend (200-Tage-Linie) |
+| TRX/CHF | mittel | 01.01.2027 01:04 | TRX/CHF: kein Einstieg gegen den langfristigen Trend (200-Tage-Linie) |
+| ZEC/CHF | mittel | 01.01.2027 01:04 | ZEC/CHF: kein Einstieg (Kursziel 2.99%, erforderlich 8.50% inkl. Gebührenpuffer) |
+| HYPE/CHF | mittel | 01.01.2027 01:04 | HYPE/CHF: kein Einstieg (Kursziel 1.85%, erforderlich 8.50% inkl. Gebührenpuffer) |
+| BTC/CHF | lang | 01.01.2027 01:04 | BTC/CHF: Signal 'raus', bleibe in Cash |
+| ETH/CHF | lang | 01.01.2027 01:04 | ETH/CHF: Signal 'raus', bleibe in Cash |
+| BNB/CHF | lang | 01.01.2027 01:04 | BNB/CHF: Signal 'raus', bleibe in Cash |
+| XRP/CHF | lang | 01.01.2027 01:04 | XRP/CHF: Signal 'raus', bleibe in Cash |
+| SOL/CHF | lang | 01.01.2027 01:04 | SOL/CHF: Signal 'raus', bleibe in Cash |
+| TRX/CHF | lang | 01.01.2027 01:04 | TRX/CHF: Signal 'raus', bleibe in Cash |
+| ZEC/CHF | lang | 01.01.2027 01:04 | ZEC/CHF: kein Einstieg (Order kleiner als Mindestgrösse) |
+| HYPE/CHF | lang | 01.01.2027 01:04 | HYPE/CHF: gekauft 0.193859 @ 61.19 |
 
 **Letzte abgeschlossene Trades**
 
