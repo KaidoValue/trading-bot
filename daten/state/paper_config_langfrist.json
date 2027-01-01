@@ -138,68 +138,68 @@
       "__dt__": "2026-12-31T00:00:00+00:00"
     },
     "mittel:BTC/CHF": {
-      "__dt__": "2027-01-01T12:00:00+00:00"
+      "__dt__": "2027-01-01T16:00:00+00:00"
     },
     "mittel:ETH/CHF": {
-      "__dt__": "2027-01-01T12:00:00+00:00"
+      "__dt__": "2027-01-01T16:00:00+00:00"
     },
     "mittel:BNB/CHF": {
-      "__dt__": "2027-01-01T12:00:00+00:00"
+      "__dt__": "2027-01-01T16:00:00+00:00"
     },
     "mittel:XRP/CHF": {
-      "__dt__": "2027-01-01T12:00:00+00:00"
+      "__dt__": "2027-01-01T16:00:00+00:00"
     },
     "mittel:SOL/CHF": {
-      "__dt__": "2027-01-01T12:00:00+00:00"
+      "__dt__": "2027-01-01T16:00:00+00:00"
     },
     "mittel:TRX/CHF": {
-      "__dt__": "2027-01-01T12:00:00+00:00"
+      "__dt__": "2027-01-01T16:00:00+00:00"
     },
     "mittel:ZEC/CHF": {
-      "__dt__": "2027-01-01T12:00:00+00:00"
+      "__dt__": "2027-01-01T16:00:00+00:00"
     },
     "mittel:HYPE/CHF": {
-      "__dt__": "2027-01-01T12:00:00+00:00"
+      "__dt__": "2027-01-01T16:00:00+00:00"
     },
     "kurz:BTC/CHF": {
-      "__dt__": "2027-01-01T18:00:00+00:00"
+      "__dt__": "2027-01-01T19:00:00+00:00"
     },
     "kurz:ETH/CHF": {
-      "__dt__": "2027-01-01T18:00:00+00:00"
+      "__dt__": "2027-01-01T19:00:00+00:00"
     },
     "kurz:BNB/CHF": {
-      "__dt__": "2027-01-01T18:00:00+00:00"
+      "__dt__": "2027-01-01T19:00:00+00:00"
     },
     "kurz:XRP/CHF": {
-      "__dt__": "2027-01-01T18:00:00+00:00"
+      "__dt__": "2027-01-01T19:00:00+00:00"
     },
     "kurz:SOL/CHF": {
-      "__dt__": "2027-01-01T18:00:00+00:00"
+      "__dt__": "2027-01-01T19:00:00+00:00"
     },
     "kurz:TRX/CHF": {
-      "__dt__": "2027-01-01T18:00:00+00:00"
+      "__dt__": "2027-01-01T19:00:00+00:00"
     },
     "kurz:ZEC/CHF": {
-      "__dt__": "2027-01-01T18:00:00+00:00"
+      "__dt__": "2027-01-01T19:00:00+00:00"
     },
     "kurz:HYPE/CHF": {
-      "__dt__": "2027-01-01T18:00:00+00:00"
+      "__dt__": "2027-01-01T19:00:00+00:00"
     },
     "stop:BTC/CHF": {
       "__dt__": "2026-11-14T00:01:00+00:00"
     },
     "stop:HYPE/CHF": {
-      "__dt__": "2027-01-01T19:31:00+00:00"
+      "__dt__": "2027-01-01T20:01:00+00:00"
     }
   },
-  "note": "[lang] BTC/CHF: Signal 'raus', bleibe in Cash | [lang] ETH/CHF: Signal 'raus', bleibe in Cash | [lang] BNB/CHF: Signal 'raus', bleibe in Cash | [lang] XRP/CHF: Signal 'raus', bleibe in Cash | [lang] SOL/CHF: Signal 'raus', bleibe in Cash | [lang] TRX/CHF: Signal 'raus', bleibe in Cash | [lang] ZEC/CHF: kein Einstieg (Order kleiner als Mindestgr\u00f6sse) | [lang] HYPE/CHF: Position offen, Signal best\u00e4tigt | [mittel] BTC/CHF: kein Signal | [mittel] ETH/CHF: kein Signal | [mittel] BNB/CHF: kein Einstieg gegen den langfristigen Trend (200-Tage-Linie) | [mittel] XRP/CHF: Signal 'raus', bleibe in Cash | [mittel] SOL/CHF: kein Signal | [mittel] TRX/CHF: kein Signal | [mittel] ZEC/CHF: kein Signal | [mittel] HYPE/CHF: kein Signal | [kurz] BTC/CHF: Signal 'raus', bleibe in Cash | [kurz] ETH/CHF: Signal 'raus', bleibe in Cash | [kurz] BNB/CHF: Signal 'raus', bleibe in Cash | [kurz] XRP/CHF: Signal 'raus', bleibe in Cash | [kurz] SOL/CHF: Signal 'raus', bleibe in Cash | [kurz] TRX/CHF: Signal 'raus', bleibe in Cash | [kurz] ZEC/CHF: Signal 'raus', bleibe in Cash | [kurz] HYPE/CHF: Position geh\u00f6rt zum Horizont \u00ablang\u00bb",
+  "note": "[lang] BTC/CHF: Signal 'raus', bleibe in Cash | [lang] ETH/CHF: Signal 'raus', bleibe in Cash | [lang] BNB/CHF: Signal 'raus', bleibe in Cash | [lang] XRP/CHF: Signal 'raus', bleibe in Cash | [lang] SOL/CHF: Signal 'raus', bleibe in Cash | [lang] TRX/CHF: Signal 'raus', bleibe in Cash | [lang] ZEC/CHF: kein Einstieg (Order kleiner als Mindestgr\u00f6sse) | [lang] HYPE/CHF: Position offen, Signal best\u00e4tigt | [mittel] BTC/CHF: kein Signal | [mittel] ETH/CHF: kein Signal | [mittel] BNB/CHF: kein Signal | [mittel] XRP/CHF: Signal 'raus', bleibe in Cash | [mittel] SOL/CHF: kein Signal | [mittel] TRX/CHF: kein Signal | [mittel] ZEC/CHF: kein Einstieg (Kursziel 2.69%, erforderlich 8.50% inkl. Geb\u00fchrenpuffer) | [mittel] HYPE/CHF: kein Signal | [kurz] BTC/CHF: Signal 'raus', bleibe in Cash | [kurz] ETH/CHF: Signal 'raus', bleibe in Cash | [kurz] BNB/CHF: Signal 'raus', bleibe in Cash | [kurz] XRP/CHF: Signal 'raus', bleibe in Cash | [kurz] SOL/CHF: Signal 'raus', bleibe in Cash | [kurz] TRX/CHF: Signal 'raus', bleibe in Cash | [kurz] ZEC/CHF: Signal 'raus', bleibe in Cash | [kurz] HYPE/CHF: Position geh\u00f6rt zum Horizont \u00ablang\u00bb",
   "decisions": {
     "lang:BTC/CHF": {
       "symbol": "BTC/CHF",
       "horizon": "lang",
       "timeframe": "1d",
       "checked": {
-        "__dt__": "2027-01-01T19:31:42.422728+00:00"
+        "__dt__": "2027-01-01T20:01:41.611338+00:00"
       },
       "bar": {
         "__dt__": "2026-12-31T00:00:00+00:00"
@@ -213,7 +213,7 @@
       "horizon": "lang",
       "timeframe": "1d",
       "checked": {
-        "__dt__": "2027-01-01T19:31:42.422728+00:00"
+        "__dt__": "2027-01-01T20:01:41.611338+00:00"
       },
       "bar": {
         "__dt__": "2026-12-31T00:00:00+00:00"
@@ -227,7 +227,7 @@
       "horizon": "lang",
       "timeframe": "1d",
       "checked": {
-        "__dt__": "2027-01-01T19:31:42.422728+00:00"
+        "__dt__": "2027-01-01T20:01:41.611338+00:00"
       },
       "bar": {
         "__dt__": "2026-12-31T00:00:00+00:00"
@@ -241,7 +241,7 @@
       "horizon": "lang",
       "timeframe": "1d",
       "checked": {
-        "__dt__": "2027-01-01T19:31:42.422728+00:00"
+        "__dt__": "2027-01-01T20:01:41.611338+00:00"
       },
       "bar": {
         "__dt__": "2026-12-31T00:00:00+00:00"
@@ -255,7 +255,7 @@
       "horizon": "lang",
       "timeframe": "1d",
       "checked": {
-        "__dt__": "2027-01-01T19:31:42.422728+00:00"
+        "__dt__": "2027-01-01T20:01:41.611338+00:00"
       },
       "bar": {
         "__dt__": "2026-12-31T00:00:00+00:00"
@@ -269,7 +269,7 @@
       "horizon": "lang",
       "timeframe": "1d",
       "checked": {
-        "__dt__": "2027-01-01T19:31:42.422728+00:00"
+        "__dt__": "2027-01-01T20:01:41.611338+00:00"
       },
       "bar": {
         "__dt__": "2026-12-31T00:00:00+00:00"
@@ -283,7 +283,7 @@
       "horizon": "lang",
       "timeframe": "1d",
       "checked": {
-        "__dt__": "2027-01-01T19:31:42.422728+00:00"
+        "__dt__": "2027-01-01T20:01:41.611338+00:00"
       },
       "bar": {
         "__dt__": "2026-12-31T00:00:00+00:00"
@@ -297,7 +297,7 @@
       "horizon": "lang",
       "timeframe": "1d",
       "checked": {
-        "__dt__": "2027-01-01T19:31:42.422728+00:00"
+        "__dt__": "2027-01-01T20:01:41.611338+00:00"
       },
       "bar": {
         "__dt__": "2026-12-31T00:00:00+00:00"
@@ -311,10 +311,10 @@
       "horizon": "mittel",
       "timeframe": "4h",
       "checked": {
-        "__dt__": "2027-01-01T19:31:42.422728+00:00"
+        "__dt__": "2027-01-01T20:01:41.611338+00:00"
       },
       "bar": {
-        "__dt__": "2027-01-01T12:00:00+00:00"
+        "__dt__": "2027-01-01T16:00:00+00:00"
       },
       "signal": 0,
       "reason": "Kein Signal",
@@ -325,10 +325,10 @@
       "horizon": "mittel",
       "timeframe": "4h",
       "checked": {
-        "__dt__": "2027-01-01T19:31:42.422728+00:00"
+        "__dt__": "2027-01-01T20:01:41.611338+00:00"
       },
       "bar": {
-        "__dt__": "2027-01-01T12:00:00+00:00"
+        "__dt__": "2027-01-01T16:00:00+00:00"
       },
       "signal": 0,
       "reason": "Kein Signal",
@@ -339,13 +339,13 @@
       "horizon": "mittel",
       "timeframe": "4h",
       "checked": {
-        "__dt__": "2027-01-01T19:31:42.422728+00:00"
+        "__dt__": "2027-01-01T20:01:41.611338+00:00"
       },
       "bar": {
-        "__dt__": "2027-01-01T12:00:00+00:00"
+        "__dt__": "2027-01-01T16:00:00+00:00"
       },
-      "signal": 1,
-      "reason": "BNB/CHF: kein Einstieg gegen den langfristigen Trend (200-Tage-Linie)",
+      "signal": 0,
+      "reason": "Kein Signal",
       "learning": null
     },
     "mittel:XRP/CHF": {
@@ -353,10 +353,10 @@
       "horizon": "mittel",
       "timeframe": "4h",
       "checked": {
-        "__dt__": "2027-01-01T19:31:42.422728+00:00"
+        "__dt__": "2027-01-01T20:01:41.611338+00:00"
       },
       "bar": {
-        "__dt__": "2027-01-01T12:00:00+00:00"
+        "__dt__": "2027-01-01T16:00:00+00:00"
       },
       "signal": -1,
       "reason": "XRP/CHF: Signal 'raus', bleibe in Cash",
@@ -367,10 +367,10 @@
       "horizon": "mittel",
       "timeframe": "4h",
       "checked": {
-        "__dt__": "2027-01-01T19:31:42.422728+00:00"
+        "__dt__": "2027-01-01T20:01:41.611338+00:00"
       },
       "bar": {
-        "__dt__": "2027-01-01T12:00:00+00:00"
+        "__dt__": "2027-01-01T16:00:00+00:00"
       },
       "signal": 0,
       "reason": "Kein Signal",
@@ -381,10 +381,10 @@
       "horizon": "mittel",
       "timeframe": "4h",
       "checked": {
-        "__dt__": "2027-01-01T19:31:42.422728+00:00"
+        "__dt__": "2027-01-01T20:01:41.611338+00:00"
       },
       "bar": {
-        "__dt__": "2027-01-01T12:00:00+00:00"
+        "__dt__": "2027-01-01T16:00:00+00:00"
       },
       "signal": 0,
       "reason": "Kein Signal",
@@ -395,13 +395,13 @@
       "horizon": "mittel",
       "timeframe": "4h",
       "checked": {
-        "__dt__": "2027-01-01T19:31:42.422728+00:00"
+        "__dt__": "2027-01-01T20:01:41.611338+00:00"
       },
       "bar": {
-        "__dt__": "2027-01-01T12:00:00+00:00"
+        "__dt__": "2027-01-01T16:00:00+00:00"
       },
-      "signal": 0,
-      "reason": "Kein Signal",
+      "signal": 1,
+      "reason": "ZEC/CHF: kein Einstieg (Kursziel 2.69%, erforderlich 8.50% inkl. Geb\u00fchrenpuffer)",
       "learning": null
     },
     "mittel:HYPE/CHF": {
@@ -409,10 +409,10 @@
       "horizon": "mittel",
       "timeframe": "4h",
       "checked": {
-        "__dt__": "2027-01-01T19:31:42.422728+00:00"
+        "__dt__": "2027-01-01T20:01:41.611338+00:00"
       },
       "bar": {
-        "__dt__": "2027-01-01T12:00:00+00:00"
+        "__dt__": "2027-01-01T16:00:00+00:00"
       },
       "signal": 0,
       "reason": "Kein Signal",
@@ -423,10 +423,10 @@
       "horizon": "kurz",
       "timeframe": "1h",
       "checked": {
-        "__dt__": "2027-01-01T19:31:42.422728+00:00"
+        "__dt__": "2027-01-01T20:01:41.611338+00:00"
       },
       "bar": {
-        "__dt__": "2027-01-01T18:00:00+00:00"
+        "__dt__": "2027-01-01T19:00:00+00:00"
       },
       "signal": -1,
       "reason": "BTC/CHF: Signal 'raus', bleibe in Cash",
@@ -443,10 +443,10 @@
       "horizon": "kurz",
       "timeframe": "1h",
       "checked": {
-        "__dt__": "2027-01-01T19:31:42.422728+00:00"
+        "__dt__": "2027-01-01T20:01:41.611338+00:00"
       },
       "bar": {
-        "__dt__": "2027-01-01T18:00:00+00:00"
+        "__dt__": "2027-01-01T19:00:00+00:00"
       },
       "signal": -1,
       "reason": "ETH/CHF: Signal 'raus', bleibe in Cash",
@@ -463,10 +463,10 @@
       "horizon": "kurz",
       "timeframe": "1h",
       "checked": {
-        "__dt__": "2027-01-01T19:31:42.422728+00:00"
+        "__dt__": "2027-01-01T20:01:41.611338+00:00"
       },
       "bar": {
-        "__dt__": "2027-01-01T18:00:00+00:00"
+        "__dt__": "2027-01-01T19:00:00+00:00"
       },
       "signal": -1,
       "reason": "BNB/CHF: Signal 'raus', bleibe in Cash",
@@ -483,10 +483,10 @@
       "horizon": "kurz",
       "timeframe": "1h",
       "checked": {
-        "__dt__": "2027-01-01T19:31:42.422728+00:00"
+        "__dt__": "2027-01-01T20:01:41.611338+00:00"
       },
       "bar": {
-        "__dt__": "2027-01-01T18:00:00+00:00"
+        "__dt__": "2027-01-01T19:00:00+00:00"
       },
       "signal": -1,
       "reason": "XRP/CHF: Signal 'raus', bleibe in Cash",
@@ -503,10 +503,10 @@
       "horizon": "kurz",
       "timeframe": "1h",
       "checked": {
-        "__dt__": "2027-01-01T19:31:42.422728+00:00"
+        "__dt__": "2027-01-01T20:01:41.611338+00:00"
       },
       "bar": {
-        "__dt__": "2027-01-01T18:00:00+00:00"
+        "__dt__": "2027-01-01T19:00:00+00:00"
       },
       "signal": -1,
       "reason": "SOL/CHF: Signal 'raus', bleibe in Cash",
@@ -523,10 +523,10 @@
       "horizon": "kurz",
       "timeframe": "1h",
       "checked": {
-        "__dt__": "2027-01-01T19:31:42.422728+00:00"
+        "__dt__": "2027-01-01T20:01:41.611338+00:00"
       },
       "bar": {
-        "__dt__": "2027-01-01T18:00:00+00:00"
+        "__dt__": "2027-01-01T19:00:00+00:00"
       },
       "signal": -1,
       "reason": "TRX/CHF: Signal 'raus', bleibe in Cash",
@@ -543,10 +543,10 @@
       "horizon": "kurz",
       "timeframe": "1h",
       "checked": {
-        "__dt__": "2027-01-01T19:31:42.422728+00:00"
+        "__dt__": "2027-01-01T20:01:41.611338+00:00"
       },
       "bar": {
-        "__dt__": "2027-01-01T18:00:00+00:00"
+        "__dt__": "2027-01-01T19:00:00+00:00"
       },
       "signal": -1,
       "reason": "ZEC/CHF: Signal 'raus', bleibe in Cash",
@@ -563,10 +563,10 @@
       "horizon": "kurz",
       "timeframe": "1h",
       "checked": {
-        "__dt__": "2027-01-01T19:31:42.422728+00:00"
+        "__dt__": "2027-01-01T20:01:41.611338+00:00"
       },
       "bar": {
-        "__dt__": "2027-01-01T18:00:00+00:00"
+        "__dt__": "2027-01-01T19:00:00+00:00"
       },
       "signal": -1,
       "reason": "HYPE/CHF: Position geh\u00f6rt zum Horizont \u00ablang\u00bb",
@@ -593,7 +593,7 @@
     "alerts": []
   },
   "updated": {
-    "__dt__": "2027-01-01T19:32:47.732329+00:00"
+    "__dt__": "2027-01-01T20:02:47.079902+00:00"
   },
   "risk": {
     "peak_equity": 100.03956552260361,
@@ -610,41 +610,41 @@
   },
   "prices": {
     "BTC/CHF": [
-      42926.1,
-      "2027-01-01T19:31:42+00:00"
+      42946.0,
+      "2027-01-01T20:01:41+00:00"
     ],
     "ETH/CHF": [
-      1410.21,
-      "2027-01-01T19:31:42+00:00"
+      1410.25,
+      "2027-01-01T20:01:41+00:00"
     ],
     "BNB/CHF": [
-      405.32161770000005,
-      "2027-01-01T19:31:42+00:00"
+      405.3118174,
+      "2027-01-01T20:01:41+00:00"
     ],
     "XRP/CHF": [
-      0.6567149946,
-      "2027-01-01T19:31:42+00:00"
+      0.6567760762,
+      "2027-01-01T20:01:41+00:00"
     ],
     "SOL/CHF": [
-      53.094393200000006,
-      "2027-01-01T19:31:42+00:00"
+      53.142885,
+      "2027-01-01T20:01:41+00:00"
     ],
     "TRX/CHF": [
-      0.25083513328,
-      "2027-01-01T19:31:42+00:00"
+      0.25078892864,
+      "2027-01-01T20:01:41+00:00"
     ],
     "ZEC/CHF": [
-      900.7147060000001,
-      "2027-01-01T19:31:42+00:00"
+      902.5455172000001,
+      "2027-01-01T20:01:41+00:00"
     ],
     "HYPE/CHF": [
-      63.7692712,
-      "2027-01-01T19:31:42+00:00"
+      63.97266139999999,
+      "2027-01-01T20:01:41+00:00"
     ]
   },
   "abgleich": {
-    "kapital": 94.56,
-    "erwartet": 94.56,
+    "kapital": 94.59,
+    "erwartet": 94.59,
     "differenz": 0.0
   },
   "paper": {
@@ -655,9 +655,9 @@
     },
     "interest_paid": 0.0,
     "interest_at": {
-      "__dt__": "2027-01-01T19:31:42.422728+00:00"
+      "__dt__": "2027-01-01T20:01:41.611338+00:00"
     },
-    "quote_usd": 1.1428702042309054,
+    "quote_usd": 1.1431445620613183,
     "volume": [
       [
         {
