@@ -1,6 +1,6 @@
 {
  "start": 100.0,
- "equity": 93.5798374360148,
+ "equity": 93.5813063588261,
  "peak": 100.37046292995028,
  "weights": {
   "config_langfrist": 0.2684,
@@ -8,20 +8,11 @@
   "config_risiko": 0.1831
  },
  "last": {
-  "config_langfrist": 94.15433874205654,
+  "config_langfrist": 94.15722212478775,
   "config_daytrading": 100.0,
-  "config_risiko": 82.99712081671117
+  "config_risiko": 83.00051028982743
  },
  "history": [
-  {
-   "t": "2026-11-20T06:35:21.745536+00:00",
-   "r": {
-    "config_langfrist": 0.0,
-    "config_daytrading": 0.0,
-    "config_risiko": 0.0
-   },
-   "equity": 94.11042842138275
-  },
   {
    "t": "2026-11-20T07:05:52.851627+00:00",
    "r": {
@@ -18012,6 +18003,15 @@
     "config_risiko": -0.0005980721206388928
    },
    "equity": 93.5798374360148
+  },
+  {
+   "t": "2027-01-01T04:06:16.408557+00:00",
+   "r": {
+    "config_langfrist": 3.062400277809019e-05,
+    "config_daytrading": 0.0,
+    "config_risiko": 4.083844213997878e-05
+   },
+   "equity": 93.5813063588261
   }
  ],
  "fees": 2.1291243652543064,
