@@ -1,6 +1,6 @@
 # 📈 Trading-Bot: Übersicht (Demo mit Spielgeld)
 
-Stand: **02.01.2027 08:05** Schweizer Zeit · wird jede Stunde automatisch aktualisiert
+Stand: **02.01.2027 08:35** Schweizer Zeit · wird jede Stunde automatisch aktualisiert
 
 > 🖥️ **[Zur Trading-Oberfläche](https://kaidovalue.github.io/trading-bot/)** (übersichtlich, mit Live-Chart)
 
@@ -14,9 +14,9 @@ Stand: **02.01.2027 08:05** Schweizer Zeit · wird jede Stunde automatisch aktua
 | | **1️⃣ Langfrist-Bot (Hauptbot)** | **2️⃣ KI-Bot (lernend, kurz bis lang)** | **3️⃣ Risiko-Bot (aggressiv, Hebel 3×)** |
 |---|---|---|---|
 | Startkapital | 100.00 CHF | 100.00 CHF | 100.00 CHF |
-| **Kapital jetzt** | **93.93 CHF** | **100.00 CHF** | **82.73 CHF** |
-| Gewinn / Verlust | 🔴 -6.07 CHF (-6.07 %) | ⚪ +0.00 CHF (+0.00 %) | 🔴 -17.27 CHF (-17.27 %) |
-| Im Einsatz (investiert) | 9.89 CHF (11 %) | 0.00 CHF (0 %) | 11.63 CHF (14 %) |
+| **Kapital jetzt** | **93.88 CHF** | **100.00 CHF** | **82.67 CHF** |
+| Gewinn / Verlust | 🔴 -6.12 CHF (-6.12 %) | ⚪ +0.00 CHF (+0.00 %) | 🔴 -17.33 CHF (-17.33 %) |
+| Im Einsatz (investiert) | 9.84 CHF (10 %) | 0.00 CHF (0 %) | 11.56 CHF (14 %) |
 | Cash (nicht investiert) | 84.04 CHF | 100.00 CHF | 71.11 CHF |
 | Offene Positionen | 1 | 0 | 1 |
 | Abgeschlossene Trades | 3 | 0 | 7 |
@@ -28,7 +28,7 @@ Stand: **02.01.2027 08:05** Schweizer Zeit · wird jede Stunde automatisch aktua
 | Hebel | ohne | ohne | 3× (Zinsen bisher 0.36 CHF) |
 | Hebel aktuell | – | – | 0.14× (erlaubt 3×) |
 | Buchhaltung | ✅ stimmt (Abweichung 0.00 CHF) | ✅ stimmt (Abweichung 0.00 CHF) | ✅ stimmt (Abweichung 0.00 CHF) |
-| Letzter Durchlauf | 02.01.2027 08:02 (vor 3 Min.) | 02.01.2027 08:04 (vor 1 Min.) | 02.01.2027 08:04 (vor 1 Min.) |
+| Letzter Durchlauf | 02.01.2027 08:32 (vor 2 Min.) | 02.01.2027 08:33 (vor 1 Min.) | 02.01.2027 08:34 (vor 1 Min.) |
 
 ## 4️⃣ Chef-Bot (verteilt auf die drei Stile)
 
@@ -37,29 +37,29 @@ Er handelt nicht selbst, sondern legt sein eigenes Kapital anteilig in die Stile
 | | |
 |---|---|
 | Startkapital | 100.00 CHF |
-| **Kapital jetzt** | **93.47 CHF** |
-| Gewinn / Verlust | 🔴 -6.53 CHF (-6.53 %) |
+| **Kapital jetzt** | **93.44 CHF** |
+| Gewinn / Verlust | 🔴 -6.56 CHF (-6.56 %) |
 | **Aktuelle Verteilung** | Langfrist 27 % · KI 30 % · Risiko 18 % · Cash 25 % |
 | Marktphase (BTC, Tageskerzen) | Abwärtstrend, wild |
 | Letzte Begründung | Marktphase «Abwärtstrend, wild», Einschätzung: Langfrist -1.1 %, KI +0.0 %, Risiko -3.9 % |
 | Umschicht-Gebühren bisher | 2.13 CHF |
 | Erfahrung im Gedächtnis | 2001 Läufe |
 
-**Was das Gedächtnis in dieser Phase weiss:** KI +0.000 %/Lauf, Langfrist -0.001 %/Lauf, Risiko -0.005 %/Lauf
+**Was das Gedächtnis in dieser Phase weiss:** KI +0.000 %/Lauf, Langfrist -0.002 %/Lauf, Risiko -0.005 %/Lauf
 
 
 ## Kurse
 
 | Coin | Kurs jetzt | 24 Std. | Live-Chart |
 |---|---|---|---|
-| **BTC** | 41'046.60 CHF | 🔴 -0.98 % | [öffnen](https://www.tradingview.com/chart/?symbol=KRAKEN:BTCCHF) |
-| **ETH** | 1'334.29 CHF | 🔴 -1.45 % | [öffnen](https://www.tradingview.com/chart/?symbol=KRAKEN:ETHCHF) |
-| **BNB** | 390.63 CHF | 🔴 -0.61 % | [öffnen](https://www.tradingview.com/chart/?symbol=KRAKEN:BNBUSD) |
-| **XRP** | 0.63 CHF | 🔴 -1.60 % | [öffnen](https://www.tradingview.com/chart/?symbol=KRAKEN:XRPUSD) |
-| **SOL** | 50.28 CHF | 🔴 -2.01 % | [öffnen](https://www.tradingview.com/chart/?symbol=KRAKEN:SOLUSD) |
-| **TRX** | 0.25 CHF | 🔴 -0.91 % | [öffnen](https://www.tradingview.com/chart/?symbol=KRAKEN:TRXUSD) |
-| **ZEC** | 795.81 CHF | 🔴 -8.54 % | [öffnen](https://www.tradingview.com/chart/?symbol=KRAKEN:ZECUSD) |
-| **HYPE** | 59.98 CHF | 🔴 -2.30 % | [öffnen](https://www.tradingview.com/chart/?symbol=KRAKEN:HYPEUSD) |
+| **BTC** | 41'004.10 CHF | 🔴 -1.08 % | [öffnen](https://www.tradingview.com/chart/?symbol=KRAKEN:BTCCHF) |
+| **ETH** | 1'335.70 CHF | 🔴 -1.35 % | [öffnen](https://www.tradingview.com/chart/?symbol=KRAKEN:ETHCHF) |
+| **BNB** | 390.60 CHF | 🔴 -0.57 % | [öffnen](https://www.tradingview.com/chart/?symbol=KRAKEN:BNBUSD) |
+| **XRP** | 0.63 CHF | 🔴 -1.73 % | [öffnen](https://www.tradingview.com/chart/?symbol=KRAKEN:XRPUSD) |
+| **SOL** | 50.25 CHF | 🔴 -2.01 % | [öffnen](https://www.tradingview.com/chart/?symbol=KRAKEN:SOLUSD) |
+| **TRX** | 0.25 CHF | 🔴 -1.05 % | [öffnen](https://www.tradingview.com/chart/?symbol=KRAKEN:TRXUSD) |
+| **ZEC** | 787.18 CHF | 🔴 -9.48 % | [öffnen](https://www.tradingview.com/chart/?symbol=KRAKEN:ZECUSD) |
+| **HYPE** | 59.66 CHF | 🔴 -2.78 % | [öffnen](https://www.tradingview.com/chart/?symbol=KRAKEN:HYPEUSD) |
 
 ## 1️⃣ Langfrist-Bot (Hauptbot)
 
@@ -69,7 +69,7 @@ _Schwerpunkt langfristig (200-Tage-Linie, Wochen bis Monate), handelt auch mitte
 
 | Coin | Gekauft am | Einstiegskurs | Kurs jetzt | Menge | Einsatz | Wert jetzt | Gewinn / Verlust | Stop-Loss |
 |---|---|---|---|---|---|---|---|---|
-| **HYPE** long (lang) | 01.01.2027 01:01 | 61.21 | 59.98 | 0.164914 | 10.10 CHF | 9.89 CHF | 🔴 -0.20 CHF (-2.01 %) | 32.64 (-46 %) |
+| **HYPE** long (lang) | 01.01.2027 01:01 | 61.21 | 59.66 | 0.164914 | 10.10 CHF | 9.84 CHF | 🔴 -0.26 CHF (-2.55 %) | 32.64 (-45 %) |
 
 **Signale jetzt**
 
@@ -90,30 +90,30 @@ _Schwerpunkt langfristig (200-Tage-Linie, Wochen bis Monate), handelt auch mitte
 
 | Coin | Horizont | Geprüft (CH) | Begründung |
 |---|---|---|---|
-| BTC/CHF | lang | 02.01.2027 08:01 | BTC/CHF: Signal 'raus', bleibe in Cash |
-| ETH/CHF | lang | 02.01.2027 08:01 | ETH/CHF: Signal 'raus', bleibe in Cash |
-| BNB/CHF | lang | 02.01.2027 08:01 | BNB/CHF: Signal 'raus', bleibe in Cash |
-| XRP/CHF | lang | 02.01.2027 08:01 | XRP/CHF: Signal 'raus', bleibe in Cash |
-| SOL/CHF | lang | 02.01.2027 08:01 | SOL/CHF: Signal 'raus', bleibe in Cash |
-| TRX/CHF | lang | 02.01.2027 08:01 | TRX/CHF: Signal 'raus', bleibe in Cash |
-| ZEC/CHF | lang | 02.01.2027 08:01 | ZEC/CHF: kein Einstieg (Order kleiner als Mindestgrösse) |
-| HYPE/CHF | lang | 02.01.2027 08:01 | HYPE/CHF: Position offen, Signal bestätigt |
-| BTC/CHF | mittel | 02.01.2027 08:01 | BTC/CHF: Signal 'raus', bleibe in Cash |
-| ETH/CHF | mittel | 02.01.2027 08:01 | ETH/CHF: Signal 'raus', bleibe in Cash |
-| BNB/CHF | mittel | 02.01.2027 08:01 | BNB/CHF: Signal 'raus', bleibe in Cash |
-| XRP/CHF | mittel | 02.01.2027 08:01 | XRP/CHF: Signal 'raus', bleibe in Cash |
-| SOL/CHF | mittel | 02.01.2027 08:01 | SOL/CHF: Signal 'raus', bleibe in Cash |
-| TRX/CHF | mittel | 02.01.2027 08:01 | Kein Signal |
-| ZEC/CHF | mittel | 02.01.2027 08:01 | Kein Signal |
-| HYPE/CHF | mittel | 02.01.2027 08:01 | Kein Signal |
-| BTC/CHF | kurz | 02.01.2027 08:01 | BTC/CHF: Signal 'raus', bleibe in Cash · KI: Keine simulierten Ausführungen: Filter, Kapital und Mindestorder prüfen |
-| ETH/CHF | kurz | 02.01.2027 08:01 | ETH/CHF: Signal 'raus', bleibe in Cash · KI: Keine simulierten Ausführungen: Filter, Kapital und Mindestorder prüfen |
-| BNB/CHF | kurz | 02.01.2027 08:01 | BNB/CHF: Signal 'raus', bleibe in Cash · KI: Keine simulierten Ausführungen: Filter, Kapital und Mindestorder prüfen |
-| XRP/CHF | kurz | 02.01.2027 08:01 | XRP/CHF: Signal 'raus', bleibe in Cash · KI: Keine simulierten Ausführungen: Filter, Kapital und Mindestorder prüfen |
-| SOL/CHF | kurz | 02.01.2027 08:01 | SOL/CHF: Signal 'raus', bleibe in Cash · KI: Keine simulierten Ausführungen: Filter, Kapital und Mindestorder prüfen |
-| TRX/CHF | kurz | 02.01.2027 08:01 | TRX/CHF: Signal 'raus', bleibe in Cash · KI: Keine simulierten Ausführungen: Filter, Kapital und Mindestorder prüfen |
-| ZEC/CHF | kurz | 02.01.2027 08:01 | ZEC/CHF: Signal 'raus', bleibe in Cash · KI: Keine simulierten Ausführungen: Filter, Kapital und Mindestorder prüfen |
-| HYPE/CHF | kurz | 02.01.2027 08:01 | HYPE/CHF: Position gehört zum Horizont «lang» · KI: Keine simulierten Ausführungen: Filter, Kapital und Mindestorder prüfen |
+| BTC/CHF | lang | 02.01.2027 08:31 | BTC/CHF: Signal 'raus', bleibe in Cash |
+| ETH/CHF | lang | 02.01.2027 08:31 | ETH/CHF: Signal 'raus', bleibe in Cash |
+| BNB/CHF | lang | 02.01.2027 08:31 | BNB/CHF: Signal 'raus', bleibe in Cash |
+| XRP/CHF | lang | 02.01.2027 08:31 | XRP/CHF: Signal 'raus', bleibe in Cash |
+| SOL/CHF | lang | 02.01.2027 08:31 | SOL/CHF: Signal 'raus', bleibe in Cash |
+| TRX/CHF | lang | 02.01.2027 08:31 | TRX/CHF: Signal 'raus', bleibe in Cash |
+| ZEC/CHF | lang | 02.01.2027 08:31 | ZEC/CHF: kein Einstieg (Order kleiner als Mindestgrösse) |
+| HYPE/CHF | lang | 02.01.2027 08:31 | HYPE/CHF: Position offen, Signal bestätigt |
+| BTC/CHF | mittel | 02.01.2027 08:31 | BTC/CHF: Signal 'raus', bleibe in Cash |
+| ETH/CHF | mittel | 02.01.2027 08:31 | ETH/CHF: Signal 'raus', bleibe in Cash |
+| BNB/CHF | mittel | 02.01.2027 08:31 | BNB/CHF: Signal 'raus', bleibe in Cash |
+| XRP/CHF | mittel | 02.01.2027 08:31 | XRP/CHF: Signal 'raus', bleibe in Cash |
+| SOL/CHF | mittel | 02.01.2027 08:31 | SOL/CHF: Signal 'raus', bleibe in Cash |
+| TRX/CHF | mittel | 02.01.2027 08:31 | Kein Signal |
+| ZEC/CHF | mittel | 02.01.2027 08:31 | Kein Signal |
+| HYPE/CHF | mittel | 02.01.2027 08:31 | Kein Signal |
+| BTC/CHF | kurz | 02.01.2027 08:31 | BTC/CHF: Signal 'raus', bleibe in Cash · KI: Keine simulierten Ausführungen: Filter, Kapital und Mindestorder prüfen |
+| ETH/CHF | kurz | 02.01.2027 08:31 | ETH/CHF: Signal 'raus', bleibe in Cash · KI: Keine simulierten Ausführungen: Filter, Kapital und Mindestorder prüfen |
+| BNB/CHF | kurz | 02.01.2027 08:31 | BNB/CHF: Signal 'raus', bleibe in Cash · KI: Keine simulierten Ausführungen: Filter, Kapital und Mindestorder prüfen |
+| XRP/CHF | kurz | 02.01.2027 08:31 | XRP/CHF: Signal 'raus', bleibe in Cash · KI: Keine simulierten Ausführungen: Filter, Kapital und Mindestorder prüfen |
+| SOL/CHF | kurz | 02.01.2027 08:31 | SOL/CHF: Signal 'raus', bleibe in Cash · KI: Keine simulierten Ausführungen: Filter, Kapital und Mindestorder prüfen |
+| TRX/CHF | kurz | 02.01.2027 08:31 | TRX/CHF: Signal 'raus', bleibe in Cash · KI: Keine simulierten Ausführungen: Filter, Kapital und Mindestorder prüfen |
+| ZEC/CHF | kurz | 02.01.2027 08:31 | ZEC/CHF: Signal 'raus', bleibe in Cash · KI: Keine simulierten Ausführungen: Filter, Kapital und Mindestorder prüfen |
+| HYPE/CHF | kurz | 02.01.2027 08:31 | HYPE/CHF: Position gehört zum Horizont «lang» · KI: Keine simulierten Ausführungen: Filter, Kapital und Mindestorder prüfen |
 
 **Letzte abgeschlossene Trades**
 
@@ -206,7 +206,7 @@ _Risikofreudig mit Hebel 3×: 200-Tage-Linie (lang) und Trendfolge (4h), nur in 
 
 | Coin | Gekauft am | Einstiegskurs | Kurs jetzt | Menge | Einsatz | Wert jetzt | Gewinn / Verlust | Stop-Loss |
 |---|---|---|---|---|---|---|---|---|
-| **HYPE** long (lang) | 01.01.2027 01:04 | 61.19 | 59.98 | 0.193859 | 11.86 CHF | 11.63 CHF | 🔴 -0.23 CHF (-1.97 %) | 39.78 (-34 %) |
+| **HYPE** long (lang) | 01.01.2027 01:04 | 61.19 | 59.66 | 0.193859 | 11.86 CHF | 11.56 CHF | 🔴 -0.30 CHF (-2.51 %) | 39.78 (-33 %) |
 
 **Signale jetzt**
 
